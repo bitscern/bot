@@ -1,0 +1,4 @@
+[INFO] DingTalk command listener started. instance=20260217133303 feature=service_control_v2 app_key_tail=s72umn
+[CARD_RAW] {'extension': '{}', 'corpId': 'ding6e49f800d2fe52594ac5d6980864d335', 'spaceType': 'im', 'userIdType': 1, 'type': 'actionCallback', 'userId': '391449415135689574', 'content': '{"cardPrivateData":{"actionIds":["single_button_node_ocljy2j7wg2"],"params":{"id":"reject:69c14ebc","text":"ºöÂÔ"}}}', 'spaceId': 'cidb3WuU32F5Iis2yZ/7oBesA==', 'outTrackId': '54ec7b46c4f73ca7e141861cdc67045826867a26b69efcca164b9e7c0853bfed', 'value': '{"cardPrivateData":{"actionIds":["single_button_node_ocljy2j7wg2"],"params":{"id":"reject:69c14ebc","text":"ºöÂÔ"}}}'}
+[CARD_ACTION] action='reject' review_id='69c14ebc'
+[INFO] ¶¤¶¤ÌáÐÑ·¢ËÍ³É¹¦

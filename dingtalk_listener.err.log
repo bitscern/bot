@@ -1,0 +1,2 @@
+2026-02-17 21:33:03,013 dingtalk_stream.client INFO     open connection, url=https://api.dingtalk.com/v1.0/gateway/connections/open [stream.py:149]
+2026-02-17 21:33:03,775 dingtalk_stream.client INFO     endpoint is {'endpoint': 'wss://wss-open-connection-union.dingtalk.com:443/connect', 'ticket': '2f767007-0c05-11f1-93b1-0622e0c34cc7'} [stream.py:71]

@@ -1,0 +1,94 @@
+﻿[2026-02-17 09:49:36] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 09:49:36] ALERT: worker unhealthy. reason=worker.pid missing, pid=0, pid_alive=False, hb_age=-1s, hb_state=
+[2026-02-17 09:50:14] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 09:50:14] ALERT: worker unhealthy. reason=worker.pid missing, pid=0, pid_alive=False, hb_age=-1s, hb_state=
+[2026-02-17 10:01:08] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:01:08] RECOVERED: worker is back. pid=43508, heartbeat_age=0.1s, state=starting
+[2026-02-17 10:02:54] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:02:55] RECOVERED: worker is back. pid=28976, heartbeat_age=0s, state=starting
+[2026-02-17 10:05:58] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:05:58] RECOVERED: worker is back. pid=41368, heartbeat_age=0.2s, state=starting
+[2026-02-17 10:09:18] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:09:18] ALERT: worker unhealthy. reason=heartbeat stale (200s > 180s), pid=37300, pid_alive=True, hb_age=200s, hb_state=starting
+[2026-02-17 10:09:18] DingTalk alert send failed.
+[2026-02-17 10:12:05] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:12:05] RECOVERED: worker is back. pid=38416, heartbeat_age=0.1s, state=starting
+[2026-02-17 10:23:35] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:23:35] RECOVERED: worker is back. pid=44416, heartbeat_age=0.3s, state=starting
+[2026-02-17 10:24:03] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:24:03] RECOVERED: worker is back. pid=2172, heartbeat_age=0.1s, state=starting
+[2026-02-17 10:26:47] Worker monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:26:48] RECOVERED: worker is back. pid=39080, heartbeat_age=0.1s, state=starting
+[2026-02-17 10:36:46] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:36:47] ALERT: system unhealthy. reason=heartbeat stale (599.2s > 180s), streamlit_pid=44544, streamlit_alive=True, worker_pid=15412, worker_alive=True, dingtalk_pid=47920, dingtalk_alive=True, hb_age=599.2s, hb_state=starting
+[2026-02-17 10:36:47] DingTalk alert send failed.
+[2026-02-17 10:36:48] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:36:48] RECOVERED: system healthy. streamlit_pid=44544, worker_pid=15412, dingtalk_pid=47920, hb_age=0.1s, hb_state=starting
+[2026-02-17 10:37:37] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:37:37] ALERT: system unhealthy. reason=streamlit.pid missing, streamlit_pid=0, streamlit_alive=False, worker_pid=45128, worker_alive=True, dingtalk_pid=46464, dingtalk_alive=True, hb_age=-1s, hb_state=
+[2026-02-17 10:37:38] DingTalk alert send failed.
+[2026-02-17 10:37:38] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:37:38] ALERT: system unhealthy. reason=streamlit.pid missing, streamlit_pid=0, streamlit_alive=False, worker_pid=45128, worker_alive=True, dingtalk_pid=46464, dingtalk_alive=True, hb_age=-1s, hb_state=
+[2026-02-17 10:37:39] DingTalk alert send failed.
+[2026-02-17 10:45:17] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:45:17] ALERT: system unhealthy. reason=streamlit.pid missing, streamlit_pid=0, streamlit_alive=False, worker_pid=0, worker_alive=False, dingtalk_pid=0, dingtalk_alive=False, hb_age=-1s, hb_state=
+[2026-02-17 10:45:18] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:45:18] RECOVERED: system healthy. streamlit_pid=40124, worker_pid=28688, dingtalk_pid=43092, hb_age=0s, hb_state=starting
+[2026-02-17 10:47:24] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:47:24] RECOVERED: system healthy. streamlit_pid=40600, worker_pid=44440, dingtalk_pid=45760, hb_age=123.8s, hb_state=error
+[2026-02-17 10:56:14] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:56:14] [System ALERT] Service abnormal. Reason: streamlit.pid missing
+[2026-02-17 10:56:30] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:56:30] [System RECOVERED] Services are healthy again.
+[2026-02-17 10:56:45] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:56:45] [System ALERT] Service abnormal. Reason: streamlit process not alive (pid=13512)
+[2026-02-17 10:56:54] System monitor started. interval=15s stale=180s cooldown=300s
+[2026-02-17 10:56:54] [System RECOVERED] Services are healthy again.
+[2026-02-17 11:00:58] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 11:00:58] 【系统告警】服务异常。原因：streamlit.pid missing
+[2026-02-17 11:03:48] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 11:03:48] 【系统恢复】服务已恢复正常。
+[2026-02-17 11:08:57] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 11:08:57] 【系统恢复】服务已恢复正常。
+[2026-02-17 12:10:36] 【系统告警】服务异常。原因：dingtalk_listener process not alive (pid=21008)
+[2026-02-17 12:10:52] UNHEALTHY (cooldown): dingtalk_listener process not alive (pid=21008)
+[2026-02-17 12:11:07] UNHEALTHY (cooldown): dingtalk_listener process not alive (pid=21008)
+[2026-02-17 12:11:22] 【系统恢复】服务已恢复正常。
+[2026-02-17 12:11:38] 【系统告警】服务异常。原因：dingtalk_listener process not alive (pid=41508)
+[2026-02-17 12:11:54] UNHEALTHY (cooldown): dingtalk_listener process not alive (pid=41508)
+[2026-02-17 12:12:09] UNHEALTHY (cooldown): dingtalk_listener process not alive (pid=41508)
+[2026-02-17 12:12:25] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 12:12:25] 【系统恢复】服务已恢复正常。
+[2026-02-17 13:02:15] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 13:02:15] 【系统恢复】服务已恢复正常。
+[2026-02-17 13:03:52] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 13:03:52] 【系统恢复】服务已恢复正常。
+[2026-02-17 13:04:59] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 13:04:59] 【系统恢复】服务已恢复正常。
+[2026-02-17 13:05:29] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 13:05:29] 【系统恢复】服务已恢复正常。
+[2026-02-17 13:32:29] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 13:32:29] 【系统告警】服务异常。原因：streamlit not listening on 8501
+[2026-02-17 13:32:46] 【系统恢复】服务已恢复正常。
+[2026-02-17 20:40:50] 【系统告警】服务异常。原因：streamlit not listening on 8501
+[2026-02-17 20:41:06] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 20:41:21] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 20:41:36] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 20:41:51] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 20:42:06] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 20:42:21] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 20:42:36] 【系统恢复】服务已恢复正常。
+[2026-02-17 21:20:04] 【系统告警】服务异常。原因：streamlit not listening on 8501
+[2026-02-17 21:20:20] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 21:20:35] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 21:20:50] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 21:21:05] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 21:21:20] UNHEALTHY (cooldown): streamlit not listening on 8501
+[2026-02-17 21:21:24] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 21:21:25] 【系统恢复】服务已恢复正常。
+[2026-02-17 21:23:25] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 21:23:25] 【系统恢复】服务已恢复正常。
+[2026-02-17 21:25:04] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 21:25:04] 【系统恢复】服务已恢复正常。
+[2026-02-17 21:33:02] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 21:33:02] 【系统恢复】服务已恢复正常。

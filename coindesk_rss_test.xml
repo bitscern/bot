@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data</title>
+    <link>https://www.coindesk.com/</link>
+    <atom:link rel="self" type="application/rss+xml" href="https://www.coindesk.com/arc/outboundfeeds/rss"/>
+    <atom:link rel="hub" href="true"/>
+    <description>Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates.</description>
+    <lastBuildDate>Sun, 15 Feb 2026 20:01:48 +0000</lastBuildDate>
+    <language>en-US</language>
+    <copyright>© 2026 CoinDesk, Inc.</copyright>
+    <generator>CoinDesk</generator>
+    <ttl>5</ttl>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <image>
+      <url>https://downloads.coindesk.com/arc/failsafe/feeds/coindesk-feed-logo.png</url>
+      <title>CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data</title>
+      <link>https://www.coindesk.com/</link>
+    </image>
+    <item>
+      <title><![CDATA[Hong Kong is trying to build up its crypto regulations: State of Crypto]]></title>
+      <link>https://www.coindesk.com/policy/2026/02/16/hong-kong-is-trying-to-build-up-its-crypto-regulations-state-of-crypto</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/68521e937f5b61ca43f1cd14e054db38a9b1ff33-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">a4b8f418-8f2a-4fe8-9d13-05544a5daf71</guid>
+      <pubDate>Sun, 15 Feb 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[Several leaders in Hong Kong announced efforts to advance the region's regulatory environment.]]></description>
+      <dc:creator>Nikhilesh De</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/policy"><![CDATA[Policy]]></category>
+      <category domain="tag"><![CDATA[Newsletters]]></category>
+      <category domain="tag"><![CDATA[State of Crypto]]></category>
+      <category domain="tag"><![CDATA[Consensus Hong Kong 2026]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Prediction markets vs. insider trading: Founders admit blockchain transparency is the only defense]]></title>
+      <link>https://www.coindesk.com/business/2026/02/13/prediction-markets-vs-insider-trading-founders-admit-blockchain-transparency-is-the-only-defense</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/ab26d549e283292e52cc9aca81b1e63929a9af3a-5889x3926.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">b6a059cc-5264-4497-976b-d070320aa1f8</guid>
+      <pubDate>Sun, 15 Feb 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Prediction markets are increasingly being framed not as gambling platforms but as vehicles for monetizing information, though founders acknowledged the line can blur.]]></description>
+      <dc:creator>Jamie Crawley</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Prediction Markets]]></category>
+      <category domain="tag"><![CDATA[Consensus Hong Kong 2026]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[BlackRock's digital assets head: Leverage-driven volatility threatens bitcoin’s narrative]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/13/blackrock-s-head-of-digital-assets-warns-leverage-driven-volatility-risks-undermine-bitcoin-s-institutional-narrative</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/429fa0eb924ea14f34828dab37f2f4372114220d-5000x3333.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">0e416149-d611-425f-9a9c-007a6cf37487</guid>
+      <pubDate>Sun, 15 Feb 2026 14:00:00 +0000</pubDate>
+      <description><![CDATA[Rampant speculation on crypto derivatives platforms is fueling volatility and risking bitcoin’s image as a stable hedge, says BlackRock’s digital assets chief.]]></description>
+      <dc:creator>Helene Braun</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[BlackRock]]></category>
+      <category domain="tag"><![CDATA[Bitcoin (Currency)]]></category>
+      <category domain="tag"><![CDATA[Bitcoin ETF]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[XRP outruns bitcoin, ether after investors piled into the recent crash]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/15/xrp-is-outrunning-bitcoin-and-ether-after-investors-piled-into-the-recent-crash</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/3417765811c38a57181abae66a079871b878e500-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">90a8d229-cbc8-42c4-83e4-42e2a06ae50e</guid>
+      <pubDate>Sun, 15 Feb 2026 13:39:18 +0000</pubDate>
+      <description><![CDATA[XRP is outperforming bitcoin and ether following signs of dip buying during recent crash.]]></description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[XRP News]]></category>
+      <category domain="tag"><![CDATA[Ripple]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Wall Street remains bullish on bitcoin while offshore traders retreat]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/15/wall-street-remains-bullish-on-bitcoin-while-offshore-traders-retreat</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/0ce20daadee6a2147c8807b254e696396e6f268d-1920x1080.png?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">d734652e-c7ba-4331-864d-e49780af7f86</guid>
+      <pubDate>Sun, 15 Feb 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[The difference in futures basis between CME and Deribit reflects varying risk appetite across regions.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="tag"><![CDATA[Derivatives]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[The Genius Act ripple effect: Sui executives say institutional demand has never been higher]]></title>
+      <link>https://www.coindesk.com/business/2026/02/13/the-genius-act-ripple-effect-sui-executives-say-institutional-demand-has-never-been-higher</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/3221189839626dd21b26b6015ff155d18bcc9043-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">f57ce273-aa0d-4018-8ea7-cb40cdfa5cd9</guid>
+      <pubDate>Sat, 14 Feb 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Evan Cheng and Stephen Mackintosh said 2025 marked a turning point for institutional adoption, with tokenization and agentic commerce emerging as the next frontier.]]></description>
+      <dc:creator>Jamie Crawley</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Elon Musk's X to launch crypto and stock trading in ‘couple weeks’]]></title>
+      <link>https://www.coindesk.com/business/2026/02/14/elon-musk-s-x-to-launch-crypto-and-stock-trading-in-couple-weeks</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/4290d2e5ba7140f5d65f68d3183a9abb87c098a4-3840x2160.png?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">1759fb3c-350f-49fc-8820-f7f132678258</guid>
+      <pubDate>Sat, 14 Feb 2026 17:33:54 +0000</pubDate>
+      <description><![CDATA[Users will be able to interact with ticker symbols in posts and execute trades within the app, the company's head of product said.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Crypto Trading]]></category>
+      <category domain="tag"><![CDATA[Social Media]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Galaxy’s Steve Kurz sees ‘great convergence’ driving crypto’s long-term outlook]]></title>
+      <link>https://www.coindesk.com/business/2026/02/14/galaxy-s-steve-kurz-sees-great-convergence-driving-crypto-s-long-term-outlook</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/dbdfd992b876c4cd7efbd3bc76dbb4eac2240899-1241x650.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">801d1214-79f0-45a0-bbda-63106e131c5e</guid>
+      <pubDate>Sat, 14 Feb 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[The firm's asset-management chief says the recent crypto selloff reflects healthy deleveraging, while infrastructure growth and institutional adoption support a bullish outlook.]]></description>
+      <dc:creator>Will Canny</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Galaxy Digital]]></category>
+      <category domain="tag"><![CDATA[Stablecoins]]></category>
+      <category domain="tag"><![CDATA[Tokenization]]></category>
+      <category domain="tag"><![CDATA[Exclusive ]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin claws back to $70,000 on cooling inflation after $8.7 billion wipeout]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/14/bitcoin-claws-back-to-usd70-000-on-cooling-inflation-after-usd8-7-billion-wipeout</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/e183c12b5e1dbaf0e0175a58c3a9425adb7b3de5-1920x1440.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">42e78c54-7d3d-42e9-91f7-53a394fcb5a8</guid>
+      <pubDate>Sat, 14 Feb 2026 12:04:00 +0000</pubDate>
+      <description><![CDATA[Despite the price recovery, the Crypto Fear & Greed Index remains in “extreme fear,” indicating underlying market anxiety.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="tag"><![CDATA[Inflation]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Trump-linked Truth Social seeks SEC approval for two crypto ETFs ]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/13/trump-linked-truth-social-seeks-sec-approval-for-two-crypto-etfs</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/6a274a4a92ce9bfd254f3fd35114c253a1e4f438-4380x2920.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">ecc07001-570d-442d-b564-420ca05ba26a</guid>
+      <pubDate>Fri, 13 Feb 2026 20:45:28 +0000</pubDate>
+      <description><![CDATA[The filings include a bitcoin and ether ETF and a staking-focused Cronos fund, deepening the Truth Social brand’s ambitions in digital asset investing.]]></description>
+      <dc:creator>Helene Braun</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Donald Trump]]></category>
+      <category domain="tag"><![CDATA[ETFs]]></category>
+      <category domain="tag"><![CDATA[U.S. Securities and Exchange Commission]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Crypto group counters Wall Street bankers with its own stablecoin principles for bill]]></title>
+      <link>https://www.coindesk.com/policy/2026/02/13/crypto-group-counters-wall-street-bankers-with-its-own-stablecoin-principles-for-bill</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/89b4d3e4c46b2fb171d451be500537464847337a-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">587bc8b4-8722-4371-8d36-d53b41cfc44b</guid>
+      <pubDate>Fri, 13 Feb 2026 19:25:19 +0000</pubDate>
+      <description><![CDATA[After the bankers shared a document at the White House demanding a total ban on stablecoin yield, the crypto side answers that it needs some stablecoin rewards.]]></description>
+      <dc:creator>Jesse Hamilton</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/policy"><![CDATA[Policy]]></category>
+      <category domain="tag"><![CDATA[Cody carbone]]></category>
+      <category domain="tag"><![CDATA[Digital Chamber]]></category>
+      <category domain="tag"><![CDATA[Market Structure Legislation]]></category>
+      <category domain="tag"><![CDATA[U.S. Senate]]></category>
+      <category domain="tag"><![CDATA[White House]]></category>
+      <category domain="tag"><![CDATA[Patrick Witt]]></category>
+      <category domain="tag"><![CDATA[Exclusive ]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Wall Street analysts slash Coinbase price targets after Q4 miss — but shares rally]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/13/wall-street-analysts-slash-coinbase-price-targets-after-q4-miss-but-shares-still-rally</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/80f99baf5da294e11a51b05b169174d736d06f9b-3840x2160.png?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">0427ad08-65bb-4d19-a2c8-54b25581a79f</guid>
+      <pubDate>Fri, 13 Feb 2026 16:22:43 +0000</pubDate>
+      <description><![CDATA[Barclays, Benchmark, Clear Street, and JPMorgan all cut targets, citing weak retail trading and macro headwinds.]]></description>
+      <dc:creator>Helene Braun</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Coinbase]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[U.S.-based DeFi group urges UK FCA to anchor crypto rules to 'unilateral control']]></title>
+      <link>https://www.coindesk.com/policy/2026/02/13/u-s-based-defi-advocacy-group-urges-uk-fca-to-anchor-crypto-rules-to-unilateral-control</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/0ab9f040f8ae1865ffd6285a1092c7c769a3e330-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">f2f3881e-e583-48b9-8293-4a701b915d96</guid>
+      <pubDate>Fri, 13 Feb 2026 15:19:34 +0000</pubDate>
+      <description><![CDATA[DeFi Education Fund says developers of non-custodial protocols should not be regulated as intermediaries under the U.K.’s proposed crypto regime.]]></description>
+      <dc:creator>Jamie Crawley</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/policy"><![CDATA[Policy]]></category>
+      <category domain="tag"><![CDATA[FCA]]></category>
+      <category domain="tag"><![CDATA[DeFi Education Fund]]></category>
+      <category domain="tag"><![CDATA[DeFi]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Ethereum Foundation leadership shake-up: Tomasz Stańczak out as co-executive director]]></title>
+      <link>https://www.coindesk.com/tech/2026/02/13/ethereum-foundation-leadership-shake-up-tomasz-stanczak-out-as-co-executive-director</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/2c4d60ec828a139fe53d6406573b644499f0c413-1920x1080.png?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">caaa3f1a-5846-4a86-8e15-9fd175b72a3f</guid>
+      <pubDate>Fri, 13 Feb 2026 15:07:59 +0000</pubDate>
+      <description><![CDATA[Stańczak came aboard in 2025 after the exit of longtime chief Aya Miyaguchi amid criticism the foundation wasn’t doing enough to push the Ethereum ecosystem.]]></description>
+      <dc:creator>Margaux Nijkerk</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/tech"><![CDATA[Tech]]></category>
+      <category domain="tag"><![CDATA[Ethereum News]]></category>
+      <category domain="tag"><![CDATA[Ethereum Foundation]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[CoinDesk 20 performance update: Uniswap (UNI) jumps 5.4%, leading index higher ]]></title>
+      <link>https://www.coindesk.com/coindesk-indices/2026/02/13/coindesk-20-performance-update-uniswap-uni-jumps-5-4-leading-index-higher</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/e1f83753c41645d819a0dc6c7ab06459e3fce407-480x360.png?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">50a69a9d-a750-4406-bfda-71f09d179309</guid>
+      <pubDate>Fri, 13 Feb 2026 14:21:31 +0000</pubDate>
+      <description><![CDATA[Bitcoin Cash (BCH), up 5.3% from Thursday, joined Uniswap (UNI) as a top performer.]]></description>
+      <dc:creator>CoinDesk Indices</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/coindesk-indices"><![CDATA[CoinDesk Indices]]></category>
+      <category domain="tag"><![CDATA[CoinDesk Indices]]></category>
+      <category domain="tag"><![CDATA[CoinDesk 20]]></category>
+      <category domain="tag"><![CDATA[charts]]></category>
+      <category domain="tag"><![CDATA[Prices]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Crypto market wobbles as investors ignore good news, look for ‘exit ramp’]]></title>
+      <link>https://www.coindesk.com/daybook-us/2026/02/13/crypto-market-wobbles-as-investors-ignore-good-news-look-for-the-exit-ramp</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/d0b8518db557826b40871f6180dae7487aa501f9-1919x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">aa641f42-8968-4c6c-bc03-8f2f5a86e578</guid>
+      <pubDate>Fri, 13 Feb 2026 12:38:13 +0000</pubDate>
+      <description><![CDATA[Your day-ahead look for Feb. 13, 2026]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/daybook-us"><![CDATA[Crypto Daybook Americas]]></category>
+      <category domain="tag"><![CDATA[Crypto Daybook Americas]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Ark Invest buys $18 million of crypto stocks including 10th consecutive Bullish purchase]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/13/ark-invest-buys-usd18-million-of-crypto-stocks-including-10th-consecutive-bullish-purchase</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/e9c99c736cf4b79270a0324031f074b3a8000b13-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">1e9846c2-f12b-4772-87bd-a2d5624add41</guid>
+      <pubDate>Fri, 13 Feb 2026 12:13:07 +0000</pubDate>
+      <description><![CDATA[Ark also bought $12 million worth of crypto-friendly investment platform Robinhood and $4 million worth of ether treasury firm Bitmine Immersion Technologies.]]></description>
+      <dc:creator>Jamie Crawley</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[ARK Invest]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin, ether little changed before U.S. inflation report]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/13/bitcoin-ether-little-changed-before-u-s-inflation-report</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/d687b13ec3ef7b92cad7c07ff5ad6c8a603ecb40-3999x2666.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">1c3fede5-b7cf-4801-92e5-a775acbefb0d</guid>
+      <pubDate>Fri, 13 Feb 2026 11:51:20 +0000</pubDate>
+      <description><![CDATA[Derivatives show tentative optimism, with cleaned-up leverage, positive funding rates and rising institutional basis, even though traders are still paying a premium for short-term downside protection.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <dc:creator>Saksham Diwan</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Crypto Markets Today]]></category>
+      <category domain="tag"><![CDATA[Derivatives]]></category>
+      <category domain="tag"><![CDATA[Altcoins]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[PGI Global CEO handed 20-year sentence for $200 million bitcoin, forex Ponzi scheme]]></title>
+      <link>https://www.coindesk.com/policy/2026/02/13/pgi-global-ceo-gets-20-years-sentence-over-usd200-million-bitcoin-ponzi-scheme</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/af6aa6a61b93c9ee04ccf52339b7f30d658a4d09-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">3b087090-0ea0-474d-b311-bf60ec78efb3</guid>
+      <pubDate>Fri, 13 Feb 2026 10:59:32 +0000</pubDate>
+      <description><![CDATA[Instead of investing in bitcoin and foreign currency trading, as promised, Palafox used new investor funds to pay old ones and siphoned millions for personal use.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/policy"><![CDATA[Policy]]></category>
+      <category domain="tag"><![CDATA[Ponzi scheme]]></category>
+      <category domain="tag"><![CDATA[Department of Justice]]></category>
+      <category domain="tag"><![CDATA[Crime]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin’s long-term rally is ‘broken’ until it reclaims $85,000, Deribit executive says]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/13/bitcoin-s-long-term-rally-is-broken-until-it-reclaims-usd85-000-deribit-executive-says</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/4568e9eaf0d6252cc8aad4587c965c937c9508df-7579x4264.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">209154a2-41c4-417f-b55b-e50e9202f6ef</guid>
+      <pubDate>Fri, 13 Feb 2026 10:19:13 +0000</pubDate>
+      <description><![CDATA[A bitcoin price drop to $58,000 could reignite buying momentum.]]></description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Consensus Hong Kong 2026]]></category>
+      <category domain="tag"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Wall Street analysts cut Coinbase price targets following Q4 earnings miss]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/13/wall-street-analysts-cut-coinbase-price-targets-following-q4-earnings-miss</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/e7cba0b23a0129275c92f036e0de39926924a27c-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">1cbcfece-c0ec-4bb7-837c-f736db391e6d</guid>
+      <pubDate>Fri, 13 Feb 2026 09:50:28 +0000</pubDate>
+      <description><![CDATA[JPMorgan said weak crypto markets pressured fourth-quarter results, but backs Coinbase’s strategy of investing through the cycle and returning capital via buybacks.]]></description>
+      <dc:creator>Will Canny</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Coinbase]]></category>
+      <category domain="tag"><![CDATA[Quarterly Earnings]]></category>
+      <category domain="tag"><![CDATA[JPMorgan Chase]]></category>
+      <category domain="tag"><![CDATA[Canaccord]]></category>
+      <category domain="tag"><![CDATA[Analysts]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Recapping Consensus Hong Kong ]]></title>
+      <link>https://www.coindesk.com/business/2026/02/13/recapping-consensus-hong-kong</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/ce74efe22dc08a263c8aee0a07c69009009ca3c3-7354x4905.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">9b103cc9-4572-4320-b33f-2fa8550a782a</guid>
+      <pubDate>Fri, 13 Feb 2026 08:33:57 +0000</pubDate>
+      <description><![CDATA[Crypto's role in payments for AI, regulatory changes and the digital asset market dominated conversations on the ground.]]></description>
+      <dc:creator>Nikhilesh De</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Consensus Hong Kong 2026]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Crypto execs Armstrong, Garlinghouse among many named to U.S. CFTC advisory group]]></title>
+      <link>https://www.coindesk.com/policy/2026/02/12/crypto-execs-armstrong-garlinghouse-among-many-named-to-u-s-cftc-advisory-group</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/e677de9a7fbe496bd8405a8d8976d6448ebd0b86-4184x2354.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">a122ec32-c53f-45f6-8a21-6505a8da4436</guid>
+      <pubDate>Thu, 12 Feb 2026 22:22:41 +0000</pubDate>
+      <description><![CDATA[The Commodity Futures Trading Commission's new chief, Mike Selig, repurposed the agency's previous CEO innovation council, almost tripling its members.]]></description>
+      <dc:creator>Jesse Hamilton</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/policy"><![CDATA[Policy]]></category>
+      <category domain="tag"><![CDATA[U.S. Commodity Futures Trading Commission]]></category>
+      <category domain="tag"><![CDATA[Coinbase]]></category>
+      <category domain="tag"><![CDATA[Ripple]]></category>
+      <category domain="tag"><![CDATA[Uniswap Labs]]></category>
+      <category domain="tag"><![CDATA[Robinhood]]></category>
+      <category domain="tag"><![CDATA[Regulations]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Coinbase misses Q4 estimates as transaction revenue falls below $1 billion]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/12/coinbase-misses-q4-estimates-as-transaction-revenue-falls-below-usd1-billion</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/1428cfaead3d335ac583e4746fde616298b261fd-1920x1080.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">67c3e91e-70cd-4e24-9abb-028def62c908</guid>
+      <pubDate>Thu, 12 Feb 2026 21:20:34 +0000</pubDate>
+      <description><![CDATA["Crypto is cyclical, and experience tells us it’s never as good, or as bad as it seems," said the company.]]></description>
+      <dc:creator>Helene Braun</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Coinbase]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin tumbles back near last week's lows as AI fears crush tech and precious metals plunge]]></title>
+      <link>https://www.coindesk.com/markets/2026/02/12/bitcoin-tumbles-back-near-last-week-s-lows-as-ai-fears-crush-tech-and-precious-metals-plunge</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/60b5c0ddc58e564eec2a0bbeaebda5b8f34f188a-1534x972.png?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">94f2e502-fb27-4a25-a910-a6d4a956d1e2</guid>
+      <pubDate>Thu, 12 Feb 2026 20:54:39 +0000</pubDate>
+      <description><![CDATA[The strong correlation between crypto and the software sector reasserted itself on Wednesday]]></description>
+      <dc:creator>Helene Braun</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+  </channel>
+</rss>
