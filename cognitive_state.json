@@ -1,9 +1,10 @@
 {
-  "last_attempt_date": "2026-02-17",
+  "last_attempt_date": "2026-02-18",
   "last_published_date": "",
   "published_files": [],
   "published_feed_entries": [
-    "5759172b8d9087336aaa"
+    "5759172b8d9087336aaa",
+    "e6cb32d5442ec83b4f79"
   ],
   "history": [
     {
@@ -14,6 +15,26 @@
       "feed_entry_id": "5759172b8d9087336aaa",
       "status": "queued_pending_review",
       "review_id": "a7cd7d0d",
+      "error": ""
+    },
+    {
+      "at": "2026-02-17T14:32:15.396804+00:00",
+      "date": "2026-02-17",
+      "file": "feed:A Wealth of Common Sense:e6cb32d5442ec83b4f79",
+      "source_kind": "feed",
+      "feed_entry_id": "e6cb32d5442ec83b4f79",
+      "status": "queued_pending_review",
+      "review_id": "185af831",
+      "error": ""
+    },
+    {
+      "at": "2026-02-18T12:01:06.957999+00:00",
+      "date": "2026-02-18",
+      "file": "feed:A Wealth of Common Sense:9d0f8f11cec1ac9e3168",
+      "source_kind": "feed",
+      "feed_entry_id": "9d0f8f11cec1ac9e3168",
+      "status": "duplicate",
+      "review_id": "abb06637",
       "error": ""
     }
   ]

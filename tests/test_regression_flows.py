@@ -1,4 +1,4 @@
-import json
+﻿import json
 import tempfile
 import types
 import unittest
@@ -84,6 +84,12 @@ class RegressionFlowTests(unittest.TestCase):
             def generate_chinese_title(self, *_args, **_kwargs):
                 return "????"
 
+            def extract_cover_subject(self, *_args, **_kwargs):
+                return "subject"
+
+            def generate_cover_image(self, *_args, **_kwargs):
+                return {}
+
         class DummyPub:
             def remove_images_from_html(self, html):
                 return html
@@ -143,6 +149,12 @@ class RegressionFlowTests(unittest.TestCase):
 
             def generate_chinese_title(self, *_args, **_kwargs):
                 return "????"
+
+            def extract_cover_subject(self, *_args, **_kwargs):
+                return "subject"
+
+            def generate_cover_image(self, *_args, **_kwargs):
+                return {}
 
             def generate_chinese_summary(self, *_args, **_kwargs):
                 return "????"
@@ -312,6 +324,12 @@ class RegressionFlowTests(unittest.TestCase):
             def generate_chinese_title(self, *_args, **_kwargs):
                 return "????"
 
+            def extract_cover_subject(self, *_args, **_kwargs):
+                return "subject"
+
+            def generate_cover_image(self, *_args, **_kwargs):
+                return {}
+
         class DummyPub:
             def remove_images_from_html(self, html):
                 return html
@@ -340,6 +358,97 @@ class RegressionFlowTests(unittest.TestCase):
         self.assertEqual(item["status"], STATUS_DRAFTED_MANUAL)
         self.assertEqual(item["draft_media_id"], "mid-cognition-1")
         self.assertEqual(item["publish_id"], "")
+
+    def test_manual_publish_title_collision_is_renamed(self) -> None:
+        rid_old = "old00001"
+        rid_new = "new00001"
+        duplicate_title = "duplicate_title_same"
+        _write_json(
+            self.database_file,
+            {
+                "last_fetch_time": "1970-01-01T00:00:00+00:00",
+                "history": [
+                    {
+                        "review_id": rid_new,
+                        "status": STATUS_PENDING_REVIEW,
+                        "title": "New Source",
+                        "summary": "New Summary",
+                        "raw_content": "new content body",
+                        "final_url": "https://example.com/new",
+                        "source_name": "CoinDesk",
+                        "score": 88,
+                        "processed_at": "2026-02-18T00:00:00+00:00",
+                    },
+                    {
+                        "review_id": rid_old,
+                        "status": STATUS_DRAFTED_MANUAL,
+                        "title": "Old Source",
+                        "summary": "Old Summary",
+                        "wechat_title": duplicate_title,
+                        "final_url": "https://example.com/old",
+                        "source_name": "CoinDesk",
+                        "score": 90,
+                        "processed_at": "2026-02-17T00:00:00+00:00",
+                    },
+                ],
+            },
+        )
+
+        class DummyAI:
+            def rewrite_article(self, *_args, **_kwargs):
+                return "<h1>dup</h1><p>body</p>"
+
+            def rewrite_cognition_article(self, *_args, **_kwargs):
+                return "<h1>dup</h1><p>body</p>"
+
+            def extract_title_from_html(self, *_args, **_kwargs):
+                return duplicate_title
+
+            def _is_mostly_chinese(self, *_args, **_kwargs):
+                return True
+
+            def generate_chinese_title(self, *_args, **_kwargs):
+                return duplicate_title
+
+            def extract_cover_subject(self, *_args, **_kwargs):
+                return "subject"
+
+            def generate_cover_image(self, *_args, **_kwargs):
+                return {}
+
+        captured = {"title": ""}
+
+        class DummyPub:
+            def remove_images_from_html(self, html):
+                return html
+
+            def upload_draft(self, title, *_args, **_kwargs):
+                captured["title"] = title
+                return "mid-new-1"
+
+            def publish_draft(self, *_args, **_kwargs):
+                return "pid-new-1"
+
+        fake_backend = types.ModuleType("backend_worker")
+        fake_backend.send_dingtalk_alert = lambda **_kwargs: None
+
+        with (
+            mock.patch.object(review_queue, "AIProcessor", DummyAI),
+            mock.patch.object(review_queue, "WeChatPublisher", DummyPub),
+            mock.patch.dict("sys.modules", {"backend_worker": fake_backend}),
+            mock.patch.object(config, "WECHAT_AUTO_PUBLISH", True),
+            mock.patch.object(config, "WECHAT_TITLE_MAX_CHARS", 20),
+        ):
+            ok, msg = review_queue.publish_pending(rid_new)
+            self.assertTrue(ok, msg)
+
+        self.assertNotEqual(captured["title"], duplicate_title)
+
+        db = _read_json(self.database_file)
+        item = [x for x in db["history"] if x["review_id"] == rid_new][0]
+        self.assertEqual(item["status"], STATUS_PUBLISHED_MANUAL)
+        self.assertTrue(item.get("wechat_title"))
+        self.assertNotEqual(item.get("wechat_title"), duplicate_title)
 
     def test_cognitive_schedule_skips_outside_window(self) -> None:
         with (

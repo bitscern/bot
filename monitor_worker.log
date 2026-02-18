@@ -92,3 +92,53 @@
 [2026-02-17 21:25:04] 【系统恢复】服务已恢复正常。
 [2026-02-17 21:33:02] 系统监控已启动。interval=15s stale=180s cooldown=300s
 [2026-02-17 21:33:02] 【系统恢复】服务已恢复正常。
+[2026-02-17 22:49:39] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 22:49:39] 【系统告警】服务异常。原因：streamlit not listening on 8501
+[2026-02-17 22:49:55] 【系统恢复】服务已恢复正常。
+[2026-02-17 23:14:34] 【系统告警】服务异常。原因：heartbeat stale (188.3s > 180s)
+[2026-02-17 23:14:50] UNHEALTHY (cooldown): heartbeat stale (204.7s > 180s)
+[2026-02-17 23:15:05] UNHEALTHY (cooldown): heartbeat stale (219.8s > 180s)
+[2026-02-17 23:15:20] UNHEALTHY (cooldown): heartbeat stale (234.9s > 180s)
+[2026-02-17 23:15:35] UNHEALTHY (cooldown): heartbeat stale (249.9s > 180s)
+[2026-02-17 23:15:50] UNHEALTHY (cooldown): heartbeat stale (265s > 180s)
+[2026-02-17 23:16:06] UNHEALTHY (cooldown): heartbeat stale (280.1s > 180s)
+[2026-02-17 23:16:21] UNHEALTHY (cooldown): heartbeat stale (295.1s > 180s)
+[2026-02-17 23:16:36] UNHEALTHY (cooldown): heartbeat stale (310.2s > 180s)
+[2026-02-17 23:16:51] UNHEALTHY (cooldown): heartbeat stale (325.3s > 180s)
+[2026-02-17 23:17:06] UNHEALTHY (cooldown): heartbeat stale (340.4s > 180s)
+[2026-02-17 23:17:21] UNHEALTHY (cooldown): heartbeat stale (355.4s > 180s)
+[2026-02-17 23:17:36] UNHEALTHY (cooldown): heartbeat stale (370.5s > 180s)
+[2026-02-17 23:17:51] UNHEALTHY (cooldown): heartbeat stale (385.6s > 180s)
+[2026-02-17 23:18:06] UNHEALTHY (cooldown): heartbeat stale (400.6s > 180s)
+[2026-02-17 23:18:21] UNHEALTHY (cooldown): heartbeat stale (415.7s > 180s)
+[2026-02-17 23:18:36] UNHEALTHY (cooldown): heartbeat stale (430.8s > 180s)
+[2026-02-17 23:18:51] UNHEALTHY (cooldown): heartbeat stale (445.9s > 180s)
+[2026-02-17 23:19:06] UNHEALTHY (cooldown): heartbeat stale (460.9s > 180s)
+[2026-02-17 23:19:21] UNHEALTHY (cooldown): heartbeat stale (476s > 180s)
+[2026-02-17 23:19:37] 【系统告警】服务异常。原因：heartbeat stale (491.1s > 180s)
+[2026-02-17 23:19:53] 【系统恢复】服务已恢复正常。
+[2026-02-17 23:22:34] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 23:22:35] 【系统恢复】服务已恢复正常。
+[2026-02-17 23:22:46] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 23:22:46] 【系统恢复】服务已恢复正常。
+[2026-02-17 23:23:38] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 23:23:38] 【系统恢复】服务已恢复正常。
+[2026-02-17 23:24:06] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 23:24:06] 【系统恢复】服务已恢复正常。
+[2026-02-17 23:25:46] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-17 23:25:46] 【系统恢复】服务已恢复正常。
+[2026-02-18 09:49:05] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-18 09:49:05] 【系统告警】服务异常。原因：streamlit not listening on 8501
+[2026-02-18 09:49:23] 【系统恢复】服务已恢复正常。
+[2026-02-18 16:20:37] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-18 16:20:38] 【系统告警】服务异常。原因：streamlit not listening on 8501
+[2026-02-18 16:20:54] 【系统恢复】服务已恢复正常。
+[2026-02-18 19:30:13] 系统监控已启动。interval=15s stale=180s cooldown=300s
+[2026-02-18 19:30:13] 【系统告警】服务异常。原因：streamlit not listening on 8501
+[2026-02-18 19:30:29] 【系统恢复】服务已恢复正常。
+[2026-02-18 22:20:28] 【系统告警】服务异常。原因：heartbeat parse failed
+[2026-02-18 22:20:44] UNHEALTHY (cooldown): heartbeat parse failed
+[2026-02-18 22:21:00] UNHEALTHY (cooldown): heartbeat parse failed
+[2026-02-18 22:21:15] UNHEALTHY (cooldown): heartbeat parse failed
+[2026-02-18 22:21:30] UNHEALTHY (cooldown): heartbeat parse failed
+[2026-02-18 22:21:45] 【系统恢复】服务已恢复正常。

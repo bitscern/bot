@@ -15,6 +15,7 @@ class WeChatPublisher:
             raise ValueError("WECHAT_APP_ID and WECHAT_APP_SECRET are required")
         self._business_card_img_url = ""
         self._business_card_marker = "data-agent-business-card='1'"
+        self._cover_marker = "data-agent-cover-image='1'"
 
     def _proxies(self) -> dict:
         proxies = {}
@@ -300,7 +301,64 @@ class WeChatPublisher:
         except Exception:
             return ""
 
+    def _upload_content_image_from_url(self, token: str, image_url: str) -> str:
+        image_url = (image_url or "").strip()
+        if not image_url:
+            return ""
+        try:
+            resp = requests.get(
+                image_url,
+                timeout=config.REQUEST_TIMEOUT_SECONDS,
+                proxies=self._proxies(),
+                headers={"User-Agent": getattr(config, "USER_AGENT", "Mozilla/5.0")},
+            )
+            resp.raise_for_status()
+            data = resp.content or b""
+            if not data:
+                return ""
+            content_type = (resp.headers.get("Content-Type") or "image/jpeg").split(";")[0].strip()
+            if not content_type.startswith("image/"):
+                return ""
+            ext = ".jpg"
+            if content_type == "image/png":
+                ext = ".png"
+            elif content_type == "image/gif":
+                ext = ".gif"
+            filename = f"content_from_url{ext}"
+            upload_url = f"https://api.weixin.qq.com/cgi-bin/media/uploadimg?access_token={token}"
+            files = {"media": (filename, data, content_type)}
+            up = requests.post(upload_url, files=files, timeout=config.REQUEST_TIMEOUT_SECONDS, proxies=self._proxies())
+            up.raise_for_status()
+            payload = up.json()
+            if payload.get("errcode", 0) != 0:
+                return ""
+            return payload.get("url", "")
+        except Exception:
+            return ""
+
+    def _insert_cover_image_at_top(self, html: str, image_url: str) -> str:
+        source = (image_url or "").strip()
+        if (not source) or (self._cover_marker in (html or "")):
+            return html
+        block = (
+            f"<p {self._cover_marker} style='text-align:center;margin:0 0 20px 0;'>"
+            f"<img src='{source}' style='display:block;width:100%;max-width:720px;height:auto;border-radius:10px;margin:0 auto;'/>"
+            "</p>"
+        )
+        text = html or ""
+        section_match = re.search(r"<section\b[^>]*>", text, flags=re.IGNORECASE)
+        if section_match:
+            idx = section_match.end()
+            return text[:idx] + "\n" + block + text[idx:]
+        return block + "\n" + text
+
     def _ensure_thumb_media_id(self, token: str, candidate: str) -> str:
+        # When AI cover is enabled, enforce AI-generated thumb and disable fixed cover fallback.
+        if bool(getattr(config, "ENABLE_AI_COVER_IMAGE", True)):
+            if candidate:
+                return candidate
+            raise RuntimeError("AI封面图未生成或上传失败，已阻止发布。")
+
         if candidate:
             return candidate
 
@@ -358,18 +416,45 @@ class WeChatPublisher:
         }
         return {"articles": [article]}
 
-    def upload_draft(self, title: str, content_html: str, digest: str, source_url: str = "", thumb_media_id: str = "") -> str:
+    def upload_draft(self, title: str, content_html: str, digest: str, source_url: str = "", thumb_media_id: str = "", cover_image_url: str = "", cover_image_path: str = "") -> str:
         token = self.get_access_token(force_refresh=False)
-        selected_thumb = self._ensure_thumb_media_id(token, thumb_media_id)
-        content_with_card = self._insert_fixed_business_card(token, content_html)
+
+        generated_thumb = ""
+        content_cover_url = ""
+        local_cover = Path((cover_image_path or "").strip()) if (cover_image_path or "").strip() else None
+        if local_cover and local_cover.is_file():
+            generated_thumb = self._upload_permanent_image(token, local_cover)
+            content_cover_url = self._upload_content_image(token, local_cover)
+        elif (cover_image_url or "").strip():
+            generated_thumb = self._upload_permanent_image_from_url(token, cover_image_url)
+            content_cover_url = self._upload_content_image_from_url(token, cover_image_url)
+        if bool(getattr(config, "ENABLE_AI_COVER_IMAGE", True)) and not generated_thumb:
+            raise RuntimeError("AI封面图上传为公众号封面失败，已阻止发布。")
+        if bool(getattr(config, "ENABLE_AI_COVER_IMAGE", True)) and not content_cover_url:
+            raise RuntimeError("AI封面图上传为正文图片失败，已阻止发布。")
+
+        selected_thumb = self._ensure_thumb_media_id(token, thumb_media_id or generated_thumb)
+        content_with_cover = self._insert_cover_image_at_top(content_html, content_cover_url)
+        content_with_card = self._insert_fixed_business_card(token, content_with_cover)
         payload = self._build_payload(title, content_with_card, digest, source_url, selected_thumb)
 
         data = self._post_draft(token, payload)
 
         if data.get("errcode") == 40001:
             token = self.get_access_token(force_refresh=True)
-            selected_thumb = self._ensure_thumb_media_id(token, thumb_media_id)
-            content_with_card = self._insert_fixed_business_card(token, content_html)
+            if local_cover and local_cover.is_file():
+                generated_thumb = self._upload_permanent_image(token, local_cover)
+                content_cover_url = self._upload_content_image(token, local_cover)
+            elif (cover_image_url or "").strip():
+                generated_thumb = self._upload_permanent_image_from_url(token, cover_image_url)
+                content_cover_url = self._upload_content_image_from_url(token, cover_image_url)
+            if bool(getattr(config, "ENABLE_AI_COVER_IMAGE", True)) and not generated_thumb:
+                raise RuntimeError("AI封面图上传为公众号封面失败（重试后），已阻止发布。")
+            if bool(getattr(config, "ENABLE_AI_COVER_IMAGE", True)) and not content_cover_url:
+                raise RuntimeError("AI封面图上传为正文图片失败（重试后），已阻止发布。")
+            selected_thumb = self._ensure_thumb_media_id(token, thumb_media_id or generated_thumb)
+            content_with_cover = self._insert_cover_image_at_top(content_html, content_cover_url)
+            content_with_card = self._insert_fixed_business_card(token, content_with_cover)
             payload = self._build_payload(title, content_with_card, digest, source_url, selected_thumb)
             data = self._post_draft(token, payload)
 
@@ -387,7 +472,8 @@ class WeChatPublisher:
             draft_content = self._get_draft_content(token, media_id)
             if not self._contains_business_card(draft_content):
                 # Retry once and keep card at tail to avoid position jump to top.
-                repaired = self._insert_fixed_business_card(token, content_html)
+                repaired = self._insert_cover_image_at_top(content_html, content_cover_url)
+                repaired = self._insert_fixed_business_card(token, repaired)
                 repaired = self._strip_business_card(repaired)
                 repaired = self._insert_fixed_business_card(token, repaired)
                 retry_payload = self._build_payload(title, repaired, digest, source_url, selected_thumb)

@@ -34,7 +34,7 @@ from dingtalk_quick_actions import (
     save_pending_card_instance,
     save_last_pending_review_id,
 )
-from review_queue import build_review_id
+from review_queue import build_review_id, ensure_unique_wechat_title
 from wechat_publisher import WeChatPublisher
 
 print = partial(builtins.print, flush=True)
@@ -1221,6 +1221,7 @@ def fetch_and_process() -> None:
         status_text = STATUS_SKIPPED_LOW_SCORE
         draft_media_id = ""
         publish_id = ""
+        generated_title = ""
         review_id = build_review_id({"final_url": final_url, "link": item["link"], "title": item["title"]})
         localized_title = ai.generate_chinese_title(
             item["title"],
@@ -1242,7 +1243,6 @@ def fetch_and_process() -> None:
                     source_url=final_url,
                     full_text=content,
                 )
-                html = publisher.remove_images_from_html(html)
                 generated_title = ai.extract_title_from_html(html, fallback=item["title"])
                 if (not ai._is_mostly_chinese(generated_title)) or (len(generated_title.encode("utf-8")) > 64):
                     generated_title = ai.generate_chinese_title(
@@ -1250,11 +1250,24 @@ def fetch_and_process() -> None:
                         item["summary"],
                         max_chars=int(getattr(config, "WECHAT_TITLE_MAX_CHARS", 20)),
                     )
+                generated_title = ensure_unique_wechat_title(
+                    ai=ai,
+                    db={"history": history},
+                    review_id=review_id,
+                    candidate_title=generated_title,
+                    raw_title=str(item.get("title", "") or ""),
+                    summary=str(item.get("summary", "") or ""),
+                    max_chars=int(getattr(config, "WECHAT_TITLE_MAX_CHARS", 20)),
+                )
+                cover_subject = ai.extract_cover_subject(item["title"], item["summary"], content)
+                cover_asset = ai.generate_cover_image(cover_subject)
                 draft_media_id = publisher.upload_draft(
                     title=generated_title,
                     content_html=html,
                     digest=item["summary"] or item["title"],
                     source_url=final_url,
+                    cover_image_url=str((cover_asset or {}).get("image_url", "") or ""),
+                    cover_image_path=str((cover_asset or {}).get("image_path", "") or ""),
                 )
                 if getattr(config, "WECHAT_AUTO_PUBLISH", True):
                     try:
@@ -1325,6 +1338,7 @@ def fetch_and_process() -> None:
             "score": score,
             "draft_media_id": draft_media_id,
             "publish_id": publish_id,
+            "wechat_title": generated_title if generated_title else "",
         }
         apply_status_transition(
             history_item,

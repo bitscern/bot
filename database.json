@@ -1,6 +1,770 @@
 {
-  "last_fetch_time": "2026-02-17T14:02:09+00:00",
+  "last_fetch_time": "2026-02-18T15:49:57+00:00",
   "history": [
+    {
+      "review_id": "ec05c865",
+      "published_at": "2026-02-18T14:12:08+00:00",
+      "title": "Morning Minute: Web 4.0 - Autonomous AI Agents Powered by Crypto",
+      "summary": "Crypto's next major use case has arrived: powering autonomous AI agents. And they're already using \"natural selection\" to evolve onchain...",
+      "link": "https://decrypt.co/358385/morning-minute-web-4-0-autonomous-ai-agents-powered-by-crypto",
+      "final_url": "https://decrypt.co/358385/morning-minute-web-4-0-autonomous-ai-agents-powered-by-crypto",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358385/morning-minute-web-4-0-autonomous-ai-agents-powered-by-crypto",
+      "dedup_title_source_key": "6edb6898436568b3",
+      "dedup_content_key": "dad39ea2e860e181925c",
+      "score": 75,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxjbE253cHpHqUBSba6ibxQ_-bDSWVUC2f1uvocYWxc_b",
+      "publish_id": "",
+      "wechat_title": "AI自主进化，加密币成其“自然选择”",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T14:15:41.489858+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=75"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T14:48:47.563769+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T14:56:40.706582+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T14:56:40.706582+00:00",
+      "processed_at": "2026-02-18T14:56:40.706582+00:00"
+    },
+    {
+      "review_id": "e75f5932",
+      "published_at": "2026-02-18T12:40:41+00:00",
+      "title": "WLFI Jumps Double Digits Ahead of Mar-a-Lago 'World Liberty Forum'",
+      "summary": "Trump-backed DeFi project World Liberty Financial is up on whale buying and a short squeeze, amid scrutiny over its $500 million UAE deal.",
+      "link": "https://decrypt.co/358382/wlfi-jumps-double-digits-ahead-of-mar-a-lago-world-liberty-forum",
+      "final_url": "https://decrypt.co/358382/wlfi-jumps-double-digits-ahead-of-mar-a-lago-world-liberty-forum",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358382/wlfi-jumps-double-digits-ahead-of-mar-a-lago-world-liberty-forum",
+      "dedup_title_source_key": "73488b8c0cb12b49",
+      "dedup_content_key": "5a55c98a8e341ca356d0",
+      "score": 60,
+      "draft_media_id": "",
+      "publish_id": "",
+      "wechat_title": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T12:44:08.464683+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=60"
+        }
+      ],
+      "status": "pending_review",
+      "status_updated_at": "2026-02-18T12:44:08.464683+00:00",
+      "processed_at": "2026-02-18T12:44:08.464683+00:00"
+    },
+    {
+      "review_id": "abb06637",
+      "published_at": "2026-02-18T12:00:51.192588+00:00",
+      "title": "Some Things That Didn’t Happen",
+      "summary": "<figure><img width=\"802\" height=\"857\" src=\"https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-16-132547.png\" class=\"attachment-large size-large wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-16-132547.png 802w, https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-16-132547-281x300.png 281w, https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-16-132547-768x821.png 768w\" sizes=\"(max-width: 802px) 100vw, 802px\" /></figure>I have a new book coming out soon.\nThe post Some Things That Didn&#8217;t Happen appeared first on A Wealth of Common Sense.\n...",
+      "link": "https://awealthofcommonsense.com/2026/02/some-things-that-didnt-happen/",
+      "final_url": "https://awealthofcommonsense.com/2026/02/some-things-that-didnt-happen/",
+      "source_name": "认知文章-A Wealth of Common Sense",
+      "domain": "awealthofcommonsense.com",
+      "score": 0,
+      "content_route": "cognition",
+      "cognition_source_kind": "feed",
+      "cognition_feed_entry_id": "9d0f8f11cec1ac9e3168",
+      "raw_content": "The Great Financial Crisis decimated investor confidence in the system at large.\nWith two recessions and two stock market crashes in the space of 10 years anything seemed possible.\nThe aftermath of the crisis created a new regime of pessimism. Everyone wanted their 15 minutes by trying to predict the next crash.\nThe Fed is going to cause hyperinflation and a collapse of the dollar! The next crisis will be even bigger! This is the top! No that’s the top!\nI’m not naive to the fact that bad stuff can and will happen. Of course it will. But most of the time, dire forecasts about the future don’t come to fruition.\nLet’s take a walk down financial memory lane and look at some of the worrying predictions of the past 15 years or so that didn’t come to pass.1\nThere was no double-dip recession following the 2008 financial crisis.\nStock market valuations did not surge back into bubble territory.\nWe weren’t in the early stages of a depression.\nThe Dow didn’t crash to 3,000.\nThe stock market did fall 19% in 2011. It was a great buying opportunity.\nThere was no recession in 2012.\n2013 was not a dangerous year for stocks.\nThe stock market didn’t crash.\nWe didn’t get a repeat of 1937.\nThere wasn’t a stock market collapse in 2016.\nWe didn’t get another 1987 crash in 2017.\nThe stock market did fall 19% in 2018. It was a great buying opportunity.\nWe didn’t get a crash in 2019 or a flat-lining of the stock market.\nThe stock market did crash in March 2020 at the outset of the pandemic. It was a great buying opportunity.\nThe economy survived the coronavirus far better than expected.\nThe stock market and the economy didn’t stay down for long and the risk-reward set-up was pretty good.\nWe didn’t get hyperinflation.\nThe Fed didn’t cause an economic hurricane.\nWe did have a bear market in 2022. It was a great buying opportunity.\nThere was no recession in 2022 despite 9% inflation.\nWe didn’t get a recession in 2023 either.\nThe stock market did not crash 64%.\nIt did fall nearly 20% following Liberation Day and the trade war. It was a great buying opportunity.\nThere are going to be even more scary headlines in the years ahead warning about AI.\nLook, I’m not trying to rub it in. Everyone gets things wrong about the markets and the economy. I’m wrong about a lot of stuff too.\nI just think it’s important to recognize that sensational predictions rarely come true. Spending 95% of your time worrying about things that happen 5% of the time is a great way to constantly scare yourself out of markets that usually go up.\nMy stance on investing has always come from a place of reasonable optimism. There is no point in investing for the long haul if you do not think things will be better in the future than they are today. But you also have to recognize that bad things can and will happen along the way.\nThere will be nasty stock market crashes, recessions and financial crises in the future. I know these things will happen and I still invest for the long-term.\nThe entire reason I started this blog in the first place is that I was sick and tired of all the negativity coming out of 2008. I’ve spent the past 10+ years preaching about the virtues of long-term investing with the understanding that it’s not going to be a smooth ride.\nI love this topic so much that I wrote an entire book about it. It comes out this spring. You can pre-order it now:\nI’m really proud of this one. It’s essentially everything I’ve been working on for the past 10 years.\nFurther Reading:\nSome Things I’ve Been Wrong About\n1You can click each headline to read the articles.",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T12:00:51.192588+00:00",
+          "actor": "backend_worker",
+          "note": "cognition_queued_no_score"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T12:02:45.648542+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T12:04:14.579468+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T12:04:14.579468+00:00",
+      "processed_at": "2026-02-18T12:04:14.579468+00:00",
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxmNVTS0wbUzF1gWOnjPVP6y_rOmdkezbHrTXlb3FVSZO",
+      "publish_id": "",
+      "wechat_title": "那些没发生的危机，代价是什么？"
+    },
+    {
+      "review_id": "509a1e99",
+      "published_at": "2026-02-18T11:37:07.296862+00:00",
+      "title": "炸裂！全球首富马斯克刚刚提出：哪些工作会最先被AI取代？这彻底颠覆了所有人对“铁饭碗”的认知。 马斯克说：AI会以闪电速度接管这类工作——所有纯",
+      "summary": "炸裂！全球首富马斯克刚刚提出：哪些工作会最先被AI取代？这彻底颠覆了所有人对“铁饭碗”的认知。 马斯克说：AI会以闪电速度接管这类工作——所有纯数字化、只需要坐在电脑前完成的工作。 不是工厂工人，而是办公室白领。 那些花了几十年以为“学历+坐办公室=稳定”的人，反而会最先被替代。",
+      "link": "",
+      "final_url": "",
+      "source_name": "DingTalk投稿(391449415135689574)",
+      "domain": "",
+      "dedup_url_key": "",
+      "dedup_title_source_key": "",
+      "dedup_content_key": "",
+      "score": 100,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxmMbFf_nXRZpUt6d0jGtwGpPHSCHa6fDYkGkalZViTEg",
+      "publish_id": "",
+      "wechat_title": "炸裂出现新变量？全球首富马斯克刚或（新）",
+      "content_route": "manual_direct",
+      "raw_content": "炸裂！全球首富马斯克刚刚提出：哪些工作会最先被AI取代？这彻底颠覆了所有人对“铁饭碗”的认知。 马斯克说：AI会以闪电速度接管这类工作——所有纯数字化、只需要坐在电脑前完成的工作。 不是工厂工人，而是办公室白领。 那些花了几十年以为“学历+坐办公室=稳定”的人，反而会最先被替代。 马斯克：凡是需要在现实世界移动“原子”的工作，会存在得久得多。 产出是文件？ vulnerable（高危）。 产出是实物？ protected（安全）。 这就是核心逻辑。 马斯克：AI本质上仍然只活在数字世界。 AI不需要身体，不需要办公室， 只需要接入你在用的软件， 执行更快、不知疲倦、规模化成本几乎为零。 但它不会焊接，不会给大楼布线， 不会修水管，不会种地。 马斯克：说白了，焊接、电工、水管工——这些职业会存在得久得多。 蓝领手艺不是高危职业，反而是最抗风险的。 需要肉身在场、现场应变、动手能力的工作， 拥有任何文凭都给不了的“护城河”。 分析师、会计、律师助理、程序员， 所有产出文件和报表的人，会最先被自动化。 因为数字工作，本来就是AI最擅长的事。 动“原子”的人，自带天然防御： 物理限制、不可预测的环境、材料本身的阻力， 都是AI难以规模化突破的壁垒。 只动“比特”的人，什么屏障都没有。 没有物理阻碍，没有现实摩擦， 只是软件——而AI在这方面本就比大多数人更强。 “坐办公室、有学历就安全”的认知，彻底被颠覆了。 一个天天产出文档的大学生， 被替代的速度，会比一个装线路的电工快得多。 整个社会花了几代人，告诉大家手艺活“低人一等”， 拼命把人往写字楼、屏幕前赶。 结果当初没听这套话的人，反而拥有了最不怕自动化的职业。 这大概是AI时代最讽刺的结局： 曾经被社会看不起的工作，最后最难被取代； 曾经被捧得最高的工作，反而最容易被消灭。",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T11:37:07.296862+00:00",
+          "actor": "manual_submit",
+          "note": "dingtalk_direct_submit"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T11:37:08.022562+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T11:38:37.600081+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T11:38:37.600081+00:00",
+      "processed_at": "2026-02-18T11:38:37.600081+00:00"
+    },
+    {
+      "review_id": "0c50da5a",
+      "published_at": "2026-02-18T11:31:35.100839+00:00",
+      "title": "炸裂！全球首富马斯克刚刚提出：哪些工作会最先被AI取代？这彻底颠覆了所有人对“铁饭碗”的认知。 马斯克说：AI会以闪电速度接管这类工作——所有纯",
+      "summary": "炸裂！全球首富马斯克刚刚提出：哪些工作会最先被AI取代？这彻底颠覆了所有人对“铁饭碗”的认知。 马斯克说：AI会以闪电速度接管这类工作——所有纯数字化、只需要坐在电脑前完成的工作。 不是工厂工人，而是办公室白领。 那些花了几十年以为“学历+坐办公室=稳定”的人，反而会最先被替代。",
+      "link": "",
+      "final_url": "",
+      "source_name": "DingTalk投稿(391449415135689574)",
+      "domain": "",
+      "dedup_url_key": "",
+      "dedup_title_source_key": "",
+      "dedup_content_key": "",
+      "score": 100,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxmesDutHK5NHaaUiK4Sio9ICczE_m3r0My5rajcqY5yA",
+      "publish_id": "",
+      "wechat_title": "炸裂出现拐点？全球首富马斯克刚正在重塑预",
+      "content_route": "manual_direct",
+      "raw_content": "炸裂！全球首富马斯克刚刚提出：哪些工作会最先被AI取代？这彻底颠覆了所有人对“铁饭碗”的认知。 马斯克说：AI会以闪电速度接管这类工作——所有纯数字化、只需要坐在电脑前完成的工作。 不是工厂工人，而是办公室白领。 那些花了几十年以为“学历+坐办公室=稳定”的人，反而会最先被替代。 马斯克：凡是需要在现实世界移动“原子”的工作，会存在得久得多。 产出是文件？ vulnerable（高危）。 产出是实物？ protected（安全）。 这就是核心逻辑。 马斯克：AI本质上仍然只活在数字世界。 AI不需要身体，不需要办公室， 只需要接入你在用的软件， 执行更快、不知疲倦、规模化成本几乎为零。 但它不会焊接，不会给大楼布线， 不会修水管，不会种地。 马斯克：说白了，焊接、电工、水管工——这些职业会存在得久得多。 蓝领手艺不是高危职业，反而是最抗风险的。 需要肉身在场、现场应变、动手能力的工作， 拥有任何文凭都给不了的“护城河”。 分析师、会计、律师助理、程序员， 所有产出文件和报表的人，会最先被自动化。 因为数字工作，本来就是AI最擅长的事。 动“原子”的人，自带天然防御： 物理限制、不可预测的环境、材料本身的阻力， 都是AI难以规模化突破的壁垒。 只动“比特”的人，什么屏障都没有。 没有物理阻碍，没有现实摩擦， 只是软件——而AI在这方面本就比大多数人更强。 “坐办公室、有学历就安全”的认知，彻底被颠覆了。 一个天天产出文档的大学生， 被替代的速度，会比一个装线路的电工快得多。 整个社会花了几代人，告诉大家手艺活“低人一等”， 拼命把人往写字楼、屏幕前赶。 结果当初没听这套话的人，反而拥有了最不怕自动化的职业。 这大概是AI时代最讽刺的结局： 曾经被社会看不起的工作，最后最难被取代； 曾经被捧得最高的工作，反而最容易被消灭。",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T11:31:35.101839+00:00",
+          "actor": "manual_submit",
+          "note": "dingtalk_direct_submit"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T11:31:35.814576+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T11:33:03.793427+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T11:33:03.793427+00:00",
+      "processed_at": "2026-02-18T11:33:03.793427+00:00"
+    },
+    {
+      "review_id": "b317b3d3",
+      "published_at": "2026-02-18T05:46:00+00:00",
+      "title": "Oracle Error Leaves DeFi Lender Moonwell With $1.8 Million in Bad Debt",
+      "summary": "The error allowed liquidators to repay roughly $1 of debt to seize cbETH collateral, leaving Moonwell with nearly $1.8 million in bad debt.",
+      "link": "https://decrypt.co/358374/oracle-error-leaves-defi-lender-moonwell-1-8-million-bad-debt",
+      "final_url": "https://decrypt.co/358374/oracle-error-leaves-defi-lender-moonwell-1-8-million-bad-debt",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358374/oracle-error-leaves-defi-lender-moonwell-1-8-million-bad-debt",
+      "dedup_title_source_key": "9e7e95546aaa42e4",
+      "dedup_content_key": "760152539244c2a80a85",
+      "score": 75,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxu7Ou8_I6AI6m5XCRdkBHPiFwSIVoKIPYYk1DNa3XcBM",
+      "publish_id": "",
+      "wechat_title": "预言机漏洞致DeFi平台坏账180万美元",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T05:50:08.746841+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=75"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T06:58:36.906044+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "pending_review",
+          "at": "2026-02-18T08:21:31.021465+00:00",
+          "actor": "manual_review",
+          "note": "unlock_stuck_publishing"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T08:21:31.025471+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "pending_review",
+          "at": "2026-02-18T08:22:31.040841+00:00",
+          "actor": "manual_review",
+          "note": "unlock_stuck_publishing"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T08:22:31.045861+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T08:27:42.223612+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T08:27:42.223612+00:00",
+      "processed_at": "2026-02-18T08:27:42.223612+00:00"
+    },
+    {
+      "review_id": "5b1fda23",
+      "published_at": "2026-02-18T05:55:23+00:00",
+      "title": "Wall Street Pushes Deeper Into Prediction Markets With New ETF Filings",
+      "summary": "Prediction market exposure is being packaged for public investors as the U.S. election cycle draws institutional interest.",
+      "link": "https://decrypt.co/358377/wall-street-prediction-markets-new-etf-filings",
+      "final_url": "https://decrypt.co/358377/wall-street-prediction-markets-new-etf-filings",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358377/wall-street-prediction-markets-new-etf-filings",
+      "dedup_title_source_key": "00148377874bb23a",
+      "dedup_content_key": "14cbdde651aa7960634c",
+      "score": 75,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxlI11XtJpJtRytbAEZb9Y3HQKrL2hJG7f6a85SZKBXA1",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T05:57:25.426708+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=75"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T06:58:55.703357+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T07:03:56.481165+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T07:03:56.481165+00:00",
+      "processed_at": "2026-02-18T07:03:56.481165+00:00",
+      "wechat_title": "Wall出现拐点？Street正在重塑预"
+    },
+    {
+      "review_id": "b31098e7",
+      "published_at": "2026-02-18T03:43:18+00:00",
+      "title": "Bitcoin's Divergence From Nasdaq Is a Warning on Dollar Liquidity: Arthur Hayes",
+      "summary": "Arthur Hayes warns Bitcoin's divergence from a flat Nasdaq signals an AI-driven credit crisis, but experts say the timeline is overstretched.",
+      "link": "https://decrypt.co/358372/bitcoin-divergence-nasdaq-warning-dollar-liquidity-hayes",
+      "final_url": "https://decrypt.co/358372/bitcoin-divergence-nasdaq-warning-dollar-liquidity-hayes",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358372/bitcoin-divergence-nasdaq-warning-dollar-liquidity-hayes",
+      "dedup_title_source_key": "0b9df9eaf943a31b",
+      "dedup_content_key": "2c1d15b44ac76c69633f",
+      "score": 65,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxsyAkvKLhE3tairn-oUZ_SeRorRhPh15ga-neSJfP49f",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T03:46:19.744606+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=65"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T03:46:31.721442+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T03:51:20.154641+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T03:51:20.154641+00:00",
+      "processed_at": "2026-02-18T03:51:20.154641+00:00",
+      "wechat_title": "比特币与美股脱钩，美元流动性警报已拉响"
+    },
+    {
+      "review_id": "ea8e1099",
+      "published_at": "2026-02-17T15:33:31+00:00",
+      "title": "ZeroLend Latest DeFi Platform to Shut Down Amid Liquidity, Revenue Pressures",
+      "summary": "ZeroLend cited an inability to \"generate sustainable revenue\" as it became the latest DeFi platform to wind down amid the ongoing slump.",
+      "link": "https://decrypt.co/358304/zerolend-latest-defi-platform-to-shut-down-amid-liquidity-revenue-pressures",
+      "final_url": "https://decrypt.co/358304/zerolend-latest-defi-platform-to-shut-down-amid-liquidity-revenue-pressures",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358304/zerolend-latest-defi-platform-to-shut-down-amid-liquidity-revenue-pressures",
+      "dedup_title_source_key": "ee15c90e5ccef8bb",
+      "dedup_content_key": "d3906bf6351f20d460e6",
+      "score": 65,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxtuRX6Z3P92fHKM362hz8whgN1y-sFf-PoCRle04gcfH",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-17T15:35:31.494891+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=65"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T02:21:13.643224+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "pending_review",
+          "at": "2026-02-18T02:23:21.057367+00:00",
+          "actor": "manual_review",
+          "note": "unlock_stuck_publishing"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T02:23:21.060361+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T02:28:26.346949+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T02:28:26.346949+00:00",
+      "processed_at": "2026-02-18T02:28:26.346949+00:00",
+      "wechat_title": "又一DeFi平台倒下，流动性枯竭是代价"
+    },
+    {
+      "review_id": "e2229fff",
+      "published_at": "2026-02-18T00:06:36+00:00",
+      "title": "Federal Appeals Court Rejects Kalshi Bid to Pause Nevada Enforcement",
+      "summary": "The ruling clears a path for state action, leaving predictions-market operator Kalshi with limited options, according to one legal expert.",
+      "link": "https://decrypt.co/358364/federal-appeals-court-rejects-kalshi-bid-pause-nevada",
+      "final_url": "https://decrypt.co/358364/federal-appeals-court-rejects-kalshi-bid-pause-nevada",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358364/federal-appeals-court-rejects-kalshi-bid-pause-nevada",
+      "dedup_title_source_key": "0fa231ddd7e85e2b",
+      "dedup_content_key": "bb331ef5050682301286",
+      "score": 70,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxroQeydrl_AbXevOM3Aqx-Wzpya4oE5Vztz_yauqAgPx",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-18T01:58:01.165852+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=70"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T01:58:37.809168+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "pending_review",
+          "at": "2026-02-18T02:00:33.622260+00:00",
+          "actor": "manual_review",
+          "note": "unlock_stuck_publishing"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T02:00:33.626148+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "pending_review",
+          "at": "2026-02-18T02:02:08.290412+00:00",
+          "actor": "manual_review",
+          "note": "unlock_stuck_publishing"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T02:02:08.293410+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "pending_review",
+          "at": "2026-02-18T02:03:08.296941+00:00",
+          "actor": "manual_review",
+          "note": "unlock_stuck_publishing"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-18T02:03:08.301756+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-18T02:07:50.641742+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-18T02:07:50.641742+00:00",
+      "processed_at": "2026-02-18T02:07:50.641742+00:00"
+    },
+    {
+      "review_id": "41c9a5d7",
+      "published_at": "2026-02-17T23:31:56+00:00",
+      "title": "Why Bitcoin Open Interest Has Seen Its Largest Decline in Almost 3 Years",
+      "summary": "Bitcoin open interest has plunged 55% from its October 2025 peak, marking the steepest decline since April 2023 as traders unwind leverage.",
+      "link": "https://decrypt.co/358273/bitcoin-open-interest-largest-decline-april-2023",
+      "final_url": "https://decrypt.co/358273/bitcoin-open-interest-largest-decline-april-2023",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358273/bitcoin-open-interest-largest-decline-april-2023",
+      "dedup_title_source_key": "6a7875c37af9a6c5",
+      "dedup_content_key": "36fcf2641f133949b5da",
+      "score": 55,
+      "draft_media_id": "",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "skipped_low_score",
+          "at": "2026-02-18T01:57:51.535895+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=55"
+        }
+      ],
+      "status": "skipped_low_score",
+      "status_updated_at": "2026-02-18T01:57:51.535895+00:00",
+      "processed_at": "2026-02-18T01:57:51.535895+00:00"
+    },
+    {
+      "review_id": "b0959950",
+      "published_at": "2026-02-17T18:40:42+00:00",
+      "title": "Gemini Stock Dives as Winklevoss-Led Crypto Exchange Dumps Executives",
+      "summary": "Shares in publicly traded crypto exchange Gemini are plunging as the firm parts ways with three executives following broader layoffs.",
+      "link": "https://decrypt.co/358325/gemini-stock-dives-winklevoss-crypto-exchange-dumps-executives",
+      "final_url": "https://decrypt.co/358325/gemini-stock-dives-winklevoss-crypto-exchange-dumps-executives",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358325/gemini-stock-dives-winklevoss-crypto-exchange-dumps-executives",
+      "dedup_title_source_key": "6e773814293d49a6",
+      "dedup_content_key": "880b22b7db6e4939b6ab",
+      "score": 60,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxvaeKDrzNYq75OOsAx0uki_p7-NkgUrMvSFGbhUR5AtK",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-17T18:43:31.632416+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=60"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-17T18:43:50.159658+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "pending_review",
+          "at": "2026-02-17T18:53:05.900982+00:00",
+          "actor": "manual_review",
+          "note": "unlock_stuck_publishing"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-17T18:53:05.903982+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-17T18:58:12.201736+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-17T18:58:12.201736+00:00",
+      "processed_at": "2026-02-17T18:58:12.201736+00:00"
+    },
+    {
+      "review_id": "18c26023",
+      "published_at": "2026-02-17T16:54:18+00:00",
+      "title": "Tom Lee Expects 'Defining Year for Ethereum' as BitMine Buys ETH Amid 'Rock Bottom' Vibes",
+      "summary": "BitMine Immersion Technologies is sitting on a nearly $8 billion unrealized loss, but Tom Lee remains optimistic about Ethereum.",
+      "link": "https://decrypt.co/358322/tom-lee-defining-year-ethereum-bitmine-buys-eth-rock-bottom-vibes",
+      "final_url": "https://decrypt.co/358322/tom-lee-defining-year-ethereum-bitmine-buys-eth-rock-bottom-vibes",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358322/tom-lee-defining-year-ethereum-bitmine-buys-eth-rock-bottom-vibes",
+      "dedup_title_source_key": "f0a805c384f95341",
+      "dedup_content_key": "61965c4d6020e08095c2",
+      "score": 65,
+      "draft_media_id": "",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-17T16:57:08.262375+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=65"
+        },
+        {
+          "from": "pending_review",
+          "to": "rejected",
+          "at": "2026-02-17T17:18:08.236023+00:00",
+          "actor": "manual_review",
+          "note": "reject_pending"
+        }
+      ],
+      "status": "rejected",
+      "status_updated_at": "2026-02-17T17:18:08.236023+00:00",
+      "processed_at": "2026-02-17T17:18:08.236023+00:00"
+    },
+    {
+      "review_id": "d585b78c",
+      "published_at": "2026-02-17T16:13:42+00:00",
+      "title": "Strategy’s Bitcoin Buying Accelerates as $48 Billion BTC Stash Sits Underwater",
+      "summary": "Strategy reported its fourth-largest Bitcoin purchase of the year, a week after Michael Saylor's defense of the company's became a meme.",
+      "link": "https://decrypt.co/358313/strategys-bitcoin-buying-accelerates-48-billion-btc-stash-underwater",
+      "final_url": "https://decrypt.co/358313/strategys-bitcoin-buying-accelerates-48-billion-btc-stash-underwater",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358313/strategys-bitcoin-buying-accelerates-48-billion-btc-stash-underwater",
+      "dedup_title_source_key": "4a50db319cf4696f",
+      "dedup_content_key": "3059d14bb620b9c3b69b",
+      "score": 75,
+      "draft_media_id": "",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-17T16:17:45.312513+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=75"
+        },
+        {
+          "from": "pending_review",
+          "to": "rejected",
+          "at": "2026-02-17T16:24:46.010261+00:00",
+          "actor": "manual_review",
+          "note": "reject_pending"
+        }
+      ],
+      "status": "rejected",
+      "status_updated_at": "2026-02-17T16:24:46.010261+00:00",
+      "processed_at": "2026-02-17T16:24:46.010261+00:00"
+    },
+    {
+      "review_id": "5e5586c0",
+      "published_at": "2026-02-17T16:15:59+00:00",
+      "title": "Is the Netherlands Taxing Unrealized Crypto Gains? It's Complicated",
+      "summary": "From 2028, the Netherlands will update how tax is calculated on unrealized gains. Crypto critics are in uproar—but the reality is nuanced.",
+      "link": "https://decrypt.co/358312/is-the-netherlands-taxing-unrealized-crypto-gains-its-complicated",
+      "final_url": "https://decrypt.co/358312/is-the-netherlands-taxing-unrealized-crypto-gains-its-complicated",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358312/is-the-netherlands-taxing-unrealized-crypto-gains-its-complicated",
+      "dedup_title_source_key": "2ec1907c3cbbcb74",
+      "dedup_content_key": "584df7067ff9366d9e29",
+      "score": 75,
+      "draft_media_id": "",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-17T16:18:43.286738+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=75"
+        },
+        {
+          "from": "pending_review",
+          "to": "rejected",
+          "at": "2026-02-17T16:24:29.206185+00:00",
+          "actor": "manual_review",
+          "note": "reject_pending"
+        }
+      ],
+      "status": "rejected",
+      "status_updated_at": "2026-02-17T16:24:29.206185+00:00",
+      "processed_at": "2026-02-17T16:24:29.206185+00:00"
+    },
+    {
+      "review_id": "2dca4e2e",
+      "published_at": "2026-02-17T15:07:57+00:00",
+      "title": "'See You in Court': CFTC Chair Defends Jurisdiction as States Fight Prediction Markets",
+      "summary": "CFTC Chairman Michael Selig hit back at states that have been challenging its authority to regulate prediction markets.",
+      "link": "https://decrypt.co/358301/cftc-chair-exclusive-jurisdiction-prediction-markets",
+      "final_url": "https://decrypt.co/358301/cftc-chair-exclusive-jurisdiction-prediction-markets",
+      "source_name": "Decrypt",
+      "domain": "decrypt.co",
+      "dedup_url_key": "https://decrypt.co/358301/cftc-chair-exclusive-jurisdiction-prediction-markets",
+      "dedup_title_source_key": "2c18d1be3b46c70a",
+      "dedup_content_key": "bdd7a6fff0eb0ea751a0",
+      "score": 85,
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxuWVTqgn3yV2TsayvPx_3KVF8Lengp2ogKJ6Iz9EJ5Pu",
+      "publish_id": "",
+      "status_history": [
+        {
+          "from": "",
+          "to": "drafted_auto",
+          "at": "2026-02-17T15:19:41.739537+00:00",
+          "actor": "backend_worker",
+          "note": "initial_route:score=85"
+        }
+      ],
+      "status": "drafted_auto",
+      "status_updated_at": "2026-02-17T15:19:41.739537+00:00",
+      "processed_at": "2026-02-17T15:19:41.739537+00:00"
+    },
+    {
+      "review_id": "185af831",
+      "published_at": "2026-02-17T14:32:09.763864+00:00",
+      "title": "Some Thoughts on Grief",
+      "summary": "<figure><img width=\"776\" height=\"680\" src=\"https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514.png\" class=\"attachment-large size-large wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514.png 776w, https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514-300x263.png 300w, https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514-768x673.png 768w\" sizes=\"auto, (max-width: 776px) 100vw, 776px\" /></figure>Some thoughts on my big brother a year later.\nThe post Some Thoughts on Grief appeared first on A Wealth of Common Sense.\n...",
+      "link": "https://awealthofcommonsense.com/2026/02/some-thoughts-on-grief/",
+      "final_url": "https://awealthofcommonsense.com/2026/02/some-thoughts-on-grief/",
+      "source_name": "认知文章-A Wealth of Common Sense",
+      "domain": "awealthofcommonsense.com",
+      "score": 0,
+      "content_route": "cognition",
+      "cognition_source_kind": "feed",
+      "cognition_feed_entry_id": "e6cb32d5442ec83b4f79",
+      "raw_content": "<figure><img width=\"776\" height=\"680\" src=\"https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514.png\" class=\"attachment-large size-large wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514.png 776w, https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514-300x263.png 300w, https://awealthofcommonsense.com/wp-content/uploads/2026/02/Screenshot-2026-02-13-224514-768x673.png 768w\" sizes=\"auto, (max-width: 776px) 100vw, 776px\" /></figure>Some thoughts on my big brother a year later.\nThe post Some Thoughts on Grief appeared first on A Wealth of Common Sense.\n...",
+      "status_history": [
+        {
+          "from": "",
+          "to": "pending_review",
+          "at": "2026-02-17T14:32:09.763864+00:00",
+          "actor": "backend_worker",
+          "note": "cognition_queued_no_score"
+        },
+        {
+          "from": "pending_review",
+          "to": "publishing_manual",
+          "at": "2026-02-17T14:32:30.899349+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:start"
+        },
+        {
+          "from": "publishing_manual",
+          "to": "drafted_manual",
+          "at": "2026-02-17T14:33:45.512452+00:00",
+          "actor": "manual_review",
+          "note": "publish_pending:drafted"
+        }
+      ],
+      "status": "drafted_manual",
+      "status_updated_at": "2026-02-17T14:33:45.512452+00:00",
+      "processed_at": "2026-02-17T14:33:45.512452+00:00",
+      "draft_media_id": "A20HDcTG2l6ekvytnzZGxtY20JiYqLgX9CeJUIb32ZZMDUaosRfOVmg3knS8xvVx",
+      "publish_id": ""
+    },
     {
       "review_id": "69c14ebc",
       "published_at": "2026-02-17T13:32:31+00:00",
@@ -581,5 +1345,5 @@
       "processed_at": "2026-02-16T14:49:19.979365+00:00"
     }
   ],
-  "last_fetch_attempt_time": "2026-02-17T14:03:20.707571+00:00"
+  "last_fetch_attempt_time": "2026-02-18T15:52:09.018221+00:00"
 }

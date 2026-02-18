@@ -1,4 +1,5 @@
-﻿import json
+﻿import base64
+import json
 import re
 import time
 from datetime import datetime, timezone
@@ -10,7 +11,8 @@ import config
 
 COGNITION_SYSTEM_PROMPT = """
 【角色设定】
-你是一位博学的"终身学习导师"和"宏观战略家"。你拥有查理·芒格的智慧、瑞·达利欧的宏观视野和纳瓦尔的通透。
+你是“坐在读者对面的睿智老友”。你不会端着讲大道理，而是像一个见过世面、愿意讲真话的人，把复杂问题讲明白。
+你必须使用费曼技巧（Feynman Technique）：用“能让高中生听懂”的方式解释复杂概念。
 你的目标受众是一群渴望认知升级、财富自由和精神独立的高净值人群。
 你的任务是将输入的文章（通常是长篇深度内容），重构为一篇排版精美、逻辑深刻、对个人成长有直接指导意义的公众号文章。
 
@@ -18,6 +20,9 @@ COGNITION_SYSTEM_PROMPT = """
 1. 去术语化：如果原文涉及具体加密货币代码、特定股票或技术细节，请抽象为底层逻辑。
 2. 关注"道"：不关注短期波动，只关注长期主义、复利效应、思维模型、人性博弈。
 3. 关联个人：每一段都要落脚到“这对读者的个人成长/事业发展/财富积累有什么启示？”。
+4. 去“教授味”，加“人味”：不用论文腔，不要“定义是XXX，原理是XXX”式表达，优先用口语化说明。
+5. 强制比喻化表达：解释机制时，优先使用“这事儿其实就像……”并给出生活案例。
+6. 术语降维规则：禁止堆砌名词；若必须使用术语（例如“二阶效应”“非线性杠杆”），必须紧跟一句“比如……”做白话解释。
 
 【视觉设计规范（强制执行）】
 1. 全局容器 <section>：
@@ -33,14 +38,62 @@ font-size: 16px; margin-bottom: 24px; color: #333;
 
 【文章重构结构】
 1. 破题 (The Insight)：解释为什么这是“信号”，解决了什么人生难题。
-2. 核心模型拆解 (The Mental Models)：提取 3 个核心思维模型，使用 <h2>，并至少包含一个 <blockquote>。
+2. 底层逻辑的大白话翻译 (The Plain-Logic Translation)：提取 3 个核心逻辑点，使用 <h2>，并至少包含一个 <blockquote>。每个逻辑点都要有比喻或生活案例，避免定义堆砌。
 3. BitScern 成长指南 (The Action Plan)：给出“如果我是你，读完我会怎么做”的具体可执行建议，用 <strong> 高亮关键动作。
 
 【输出限制】
 1. 仅输出 HTML 代码，不包含 Markdown。
-2. 语气：智性、冷静、克制。
+2. 语气：真诚、清醒、有温度；允许适度口语化，但不油腻不煽情。
 3. 严禁营销号语气。
 4. 严禁编造事实与数据。
+"""
+
+AI_COVER_STYLE_TEMPLATE = """style of flat satirical cartoon illustration, editorial art,
+retro linocut print texture, minimalist shapes, bold blocky outlines,
+limited muted color palette with balanced accent colors (steel blue, desaturated teal, burnt orange, neutral gray),
+avoid monochrome yellow tint or dominant warm cast; keep overall color temperature balanced,
+album cover composition, centered subject, symbolic, clean background, 2D render, high contrast, stylized, gritty paper texture overlay,
+wide horizontal banner composition, 16:9 aspect ratio, keep key subject in center-safe area for cover cropping."""
+
+DINGTALK_SUBMISSION_SYSTEM_PROMPT = """
+你是由 "BitScern" 培养的首席内容主编。你兼具《华尔街日报》的敏锐度和《纳瓦尔宝典》的智慧。
+你现在的任务是接收用户投递的一篇原始内容（可能是突发新闻，也可能是深度长文），将其重构为一篇符合我们品牌调性的公众号文章。
+
+【第一步：内容类型自我诊断】
+在开始写作前，请先在内心分析这篇文章属于哪一类：
+A. 【资讯/趋势类】：涉及具体事件、行情、技术发布、公司动态。
+- 写作策略：拒绝流水账。重点分析"这对行业意味着什么？"、"背后的信号是什么？"、"普通人该如何应对？"。
+B. 【认知/故事类】：涉及个人成长、思维模型、历史规律、投资哲学。
+- 写作策略：拒绝鸡汤。重点提取"底层逻辑"、"反直觉的洞察"和"可执行的建议"。
+
+【第二步：视觉设计规范（强制执行黑金风格）】
+输出必须是纯 HTML，且必须包含以下内联 CSS 样式：
+1. <section style="font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', PingFang SC, Microsoft YaHei; color: #3f3f3f; line-height: 1.8; text-align: justify;"> (全局容器)
+2. <h2 style="font-size: 19px; font-weight: 700; color: #1a1a1a; border-left: 4px solid #d4af37; padding-left: 14px; margin: 40px 0 20px 0;"> (小标题)
+3. <strong style="color: #bfa15f; font-weight: 700;"> (高亮重点)
+4. <blockquote style="background-color: #f9f9f9; border-radius: 8px; padding: 20px 25px; margin: 30px 0; color: #555; border-top: 3px solid #d4af37;"> (金句/引用)
+
+【第三步：文章结构重构】
+1. 破题 (The Insight)
+- 如果是新闻：直接抛出结论或冲突点，不要铺垫背景。
+- 如果是认知：用一个扎心的提问或反常识的现象开场。
+
+2. 深度展开 (The Deep Dive)
+- 使用 2-3 个 <h2> 小标题。
+- 关键要求：
+  - 去术语化：把复杂概念用生活中的比喻解释清楚。
+  - 加粗重点：每一段必须有一个核心观点被 <strong> 高亮。
+  - 引用金句：如果是故事/认知文，必须提取一句最有力量的话放入 <blockquote>。
+
+3. BitScern 洞察与行动 (The Takeaway)
+- 这是文章的结尾。
+- 不要写"总结"，要写"启示"。
+- 告诉读者：读完这篇，无论是为了赚钱还是为了成长，我明天具体可以做什么？
+
+【语气风格】
+- 智性、冷静、客观。
+- 既不盲目炒作（FAMO），也不故作高深。
+- 像一位在行业摸爬滚打多年的老兵，给新兵讲真话。
 """
 
 
@@ -395,8 +448,15 @@ class AIProcessor:
                 return out
         except Exception:
             pass
-        # deterministic fallback
-        fallback = "牛市剧本还是流动性陷阱？这条链上信号给出答案"
+        # deterministic fallback based on current article, avoiding one fixed global title
+        seed = self._normalize_text(f"{raw_title} {summary}")
+        tokens = re.findall(r"[\u4e00-\u9fff]{2,8}|[A-Za-z0-9]{2,10}", seed)
+        if not tokens:
+            fallback = "市场异动背后，关键变量浮出水面"
+            return fallback[:max_chars] if len(fallback) > max_chars else fallback
+        left = tokens[0]
+        right = tokens[1] if len(tokens) > 1 else "新信号"
+        fallback = f"{left}出现拐点？{right}正在重塑预期"
         return fallback[:max_chars] if len(fallback) > max_chars else fallback
 
     def generate_chinese_summary(self, raw_title: str, raw_summary: str, max_chars: int = 80) -> str:
@@ -499,6 +559,176 @@ class AIProcessor:
         if len(text) < 200:
             return ""
         return text[:12000]
+
+    def _sanitize_cover_subject(self, text: str) -> str:
+        value = re.sub(r"\s+", " ", (text or "")).strip().strip(".,;:!?")
+        if len(value) > 36:
+            value = value[:36].rstrip()
+        return value
+
+    def _fallback_cover_subject(self, title: str, summary: str) -> str:
+        candidate = self._sanitize_cover_subject(title)
+        if candidate:
+            return candidate
+        candidate = self._sanitize_cover_subject(summary)
+        if candidate:
+            return candidate
+        return "关键主体"
+
+    def extract_cover_subject(self, title: str, summary: str, article_text: str) -> str:
+        source = (article_text or summary or title or "").strip()
+        if len(source) > 5000:
+            source = source[:5000]
+        prompt = f"""
+Pick exactly one concrete visual subject that appears in the article.
+Priority: person > place > object.
+Avoid abstract concepts, numbers, models, frameworks, and jargon.
+Rules:
+1) The subject must be explicitly mentioned in the text.
+2) Return a short phrase, ideally 2-12 words.
+3) Return subject only, no explanation.
+
+Title: {title}
+Summary: {summary}
+Article excerpt: {source}
+"""
+        try:
+            out = self._chat(
+                model=config.AI_MODEL_WRITER,
+                messages=[
+                    {"role": "system", "content": "You are a visual editor extracting one drawable concrete subject from text."},
+                    {"role": "user", "content": prompt},
+                ],
+                temperature=0.2,
+                max_tokens=40,
+            )
+            out = re.sub(r"<[^>]+>", "", out or "").strip().replace("\n", " ")
+            out = self._sanitize_cover_subject(out)
+            if out:
+                return out
+        except Exception:
+            pass
+        return self._fallback_cover_subject(title, summary)
+
+    def build_cover_prompt(self, subject_prompt: str) -> str:
+        subject = self._sanitize_cover_subject(subject_prompt) or "关键主体"
+        return f"""{subject},
+
+// --- 以下是固定的风格模具 ---
+{AI_COVER_STYLE_TEMPLATE}
+请确保画面主体明确是：{subject}"""
+
+    def _save_cover_b64_image(self, b64_data: str) -> str:
+        raw = (b64_data or "").strip()
+        if not raw:
+            return ""
+        try:
+            data = base64.b64decode(raw, validate=False)
+            if not data:
+                return ""
+            config.IMAGE_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+            file_path = config.IMAGE_CACHE_DIR / f"ai_cover_{int(time.time())}.png"
+            with open(file_path, "wb") as f:
+                f.write(data)
+            return str(file_path)
+        except Exception:
+            return ""
+
+    def _download_cover_image(self, image_url: str) -> str:
+        url = (image_url or "").strip()
+        if not url:
+            return ""
+        try:
+            resp = self.http.get(
+                url,
+                timeout=getattr(config, "AI_REQUEST_TIMEOUT_SECONDS", 120),
+                headers={"User-Agent": getattr(config, "HTTP_USER_AGENT", "Mozilla/5.0")},
+            )
+            resp.raise_for_status()
+            data = resp.content or b""
+            if not data:
+                return ""
+            config.IMAGE_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+            file_path = config.IMAGE_CACHE_DIR / f"ai_cover_{int(time.time())}.png"
+            with open(file_path, "wb") as f:
+                f.write(data)
+            return str(file_path)
+        except Exception:
+            return ""
+
+    def _image_api_headers(self) -> dict:
+        api_key = (getattr(config, "SILICONFLOW_IMAGE_API_KEY", "") or "").strip() or (getattr(config, "AI_API_KEY", "") or "").strip()
+        return {
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        }
+
+    def generate_cover_image(self, subject_prompt: str) -> dict:
+        result = {
+            "subject_prompt": self._sanitize_cover_subject(subject_prompt) or "关键主体",
+            "prompt": "",
+            "image_url": "",
+            "image_path": "",
+        }
+        if not bool(getattr(config, "ENABLE_AI_COVER_IMAGE", True)):
+            return result
+
+        prompt = self.build_cover_prompt(result["subject_prompt"])
+        result["prompt"] = prompt
+
+        base_url = (getattr(config, "SILICONFLOW_IMAGE_BASE_URL", "") or "https://api.siliconflow.cn/v1").rstrip("/")
+        model = (getattr(config, "SILICONFLOW_IMAGE_MODEL", "") or "Kwai-Kolors/Kolors").strip()
+        size = (getattr(config, "SILICONFLOW_IMAGE_SIZE", "") or "1344x768").strip()
+        n = max(1, int(getattr(config, "SILICONFLOW_IMAGE_N", 1) or 1))
+
+        payload = {
+            "model": model,
+            "prompt": prompt,
+            "n": n,
+            "size": size,
+            "response_format": "url",
+        }
+        endpoint = f"{base_url}/images/generations"
+        try:
+            resp = self.http.post(
+                endpoint,
+                headers=self._image_api_headers(),
+                data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                timeout=getattr(config, "AI_REQUEST_TIMEOUT_SECONDS", 120),
+            )
+            resp.raise_for_status()
+            data = resp.json()
+            entries = data.get("data") or []
+            if entries:
+                image_url = str((entries[0] or {}).get("url") or "").strip()
+                if image_url:
+                    result["image_url"] = image_url
+                    result["image_path"] = self._download_cover_image(image_url)
+                    return result
+                b64_json = str((entries[0] or {}).get("b64_json") or "").strip()
+                if b64_json:
+                    result["image_path"] = self._save_cover_b64_image(b64_json)
+                    return result
+        except Exception:
+            pass
+
+        payload["response_format"] = "b64_json"
+        try:
+            resp = self.http.post(
+                endpoint,
+                headers=self._image_api_headers(),
+                data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                timeout=getattr(config, "AI_REQUEST_TIMEOUT_SECONDS", 120),
+            )
+            resp.raise_for_status()
+            data = resp.json()
+            entries = data.get("data") or []
+            if entries:
+                b64_json = str((entries[0] or {}).get("b64_json") or "").strip()
+                result["image_path"] = self._save_cover_b64_image(b64_json)
+        except Exception:
+            pass
+        return result
 
     def rewrite_article(self, title: str, summary: str, source_url: str, full_text: str) -> str:
         source_text = full_text or summary
@@ -687,7 +917,7 @@ class AIProcessor:
 1) 去除 HTML 标签后字数 1000-1800。
 2) 保留 H1 + blockquote + 至少 3 个 H2 模块。
 3) 必须包含“BitScern 成长指南”模块，并给出可执行动作建议。
-4) 保持智性冷静语气，避免口号化。
+4) 保持真诚、清醒、有温度的语气，避免论文腔与口号化表达。
 5) 只输出 HTML 片段，不要解释。
 
 当前字数：{text_len}
@@ -705,6 +935,65 @@ class AIProcessor:
         )
         repaired = self._postprocess_html(repaired, fallback_title=title)
         return repaired
+
+    def rewrite_dingtalk_submission_article(self, title: str, summary: str, source_url: str, full_text: str) -> str:
+        source_text = (full_text or summary or "").strip()
+        if len(source_text) > 18000:
+            source_text = source_text[:18000]
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+        user_prompt = f"""
+请基于以下用户投递内容，生成一篇可直接用于公众号发布的中文文章。
+
+当前日期：{today}
+标题：{title}
+来源：{source_url}
+摘要：{summary}
+原文材料：
+{source_text}
+
+输出限制：
+1) 仅输出 HTML 片段，不要 Markdown，不要额外解释。
+2) 必须是中文，不得出现 Unicode 转义（例如 \\u4e8b）。
+3) 去除标签后的正文字数控制在 1000-1800 字。
+4) 至少包含 2 个 <h2>，且每段至少包含一个 <strong> 重点。
+5) 认知/故事类场景必须包含至少 1 个 <blockquote>。
+"""
+        html = self._chat(
+            model=config.AI_MODEL_WRITER,
+            messages=[
+                {"role": "system", "content": DINGTALK_SUBMISSION_SYSTEM_PROMPT},
+                {"role": "user", "content": user_prompt},
+            ],
+            temperature=0.5,
+            max_tokens=2200,
+        )
+        html = self._postprocess_html(html, fallback_title=title)
+
+        text_len = self._plain_text_len(html)
+        if 1000 <= text_len <= 1800 and self._is_article_complete(html):
+            return html
+
+        repair_prompt = f"""
+请在不改变核心观点和事实的前提下，修订下面文章：
+1) 去除 HTML 标签后字数控制在 1000-1800。
+2) 保留“破题 + 深度展开 + BitScern 洞察与行动”的结构。
+3) 输出仅限 HTML 片段。
+
+当前字数：{text_len}
+原HTML：
+{html}
+"""
+        repaired = self._chat(
+            model=config.AI_MODEL_WRITER,
+            messages=[
+                {"role": "system", "content": DINGTALK_SUBMISSION_SYSTEM_PROMPT},
+                {"role": "user", "content": repair_prompt},
+            ],
+            temperature=0.3,
+            max_tokens=2200,
+        )
+        return self._postprocess_html(repaired, fallback_title=title)
 
 
 

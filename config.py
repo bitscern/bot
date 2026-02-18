@@ -89,6 +89,13 @@ AI_MODEL_WRITER = os.getenv("AI_MODEL_WRITER", "deepseek-chat")
 AI_REQUEST_TIMEOUT_SECONDS = int(os.getenv("AI_REQUEST_TIMEOUT_SECONDS", "120"))
 AI_MAX_RETRIES = int(os.getenv("AI_MAX_RETRIES", "3"))
 
+ENABLE_AI_COVER_IMAGE = os.getenv("ENABLE_AI_COVER_IMAGE", "true").lower() == "true"
+SILICONFLOW_IMAGE_BASE_URL = os.getenv("SILICONFLOW_IMAGE_BASE_URL", "https://api.siliconflow.cn/v1")
+SILICONFLOW_IMAGE_API_KEY = os.getenv("SILICONFLOW_IMAGE_API_KEY", "")
+SILICONFLOW_IMAGE_MODEL = os.getenv("SILICONFLOW_IMAGE_MODEL", "Kwai-Kolors/Kolors")
+SILICONFLOW_IMAGE_SIZE = os.getenv("SILICONFLOW_IMAGE_SIZE", "1344x768")
+SILICONFLOW_IMAGE_N = int(os.getenv("SILICONFLOW_IMAGE_N", "1"))
+
 WECHAT_APP_ID = os.getenv("WECHAT_APP_ID", "wx5d1ba28b3e9e0986")
 WECHAT_APP_SECRET = os.getenv("WECHAT_APP_SECRET", "46b89712607ce7118a2a55865d0f777f")
 WECHAT_AUTHOR = os.getenv("WECHAT_AUTHOR", "Byn")
@@ -161,7 +168,7 @@ SCORE_THRESHOLD_AUTO = int(os.getenv("SCORE_THRESHOLD_AUTO", "80"))
 SCORE_THRESHOLD_REVIEW = int(os.getenv("SCORE_THRESHOLD_REVIEW", "60"))
 
 # Daily cognitive article schedule (local time).
-COGNITIVE_PUBLISH_ENABLED = os.getenv("COGNITIVE_PUBLISH_ENABLED", "false").lower() == "true"
+COGNITIVE_PUBLISH_ENABLED = os.getenv("COGNITIVE_PUBLISH_ENABLED", "true").lower() == "true"
 COGNITIVE_ARTICLES_DIR = BASE_DIR / os.getenv("COGNITIVE_ARTICLES_DIR", "cognitive_articles")
 COGNITIVE_STATE_FILE = BASE_DIR / os.getenv("COGNITIVE_STATE_FILE", "cognitive_state.json")
 COGNITIVE_PUBLISH_HOUR_LOCAL = int(os.getenv("COGNITIVE_PUBLISH_HOUR_LOCAL", "20"))

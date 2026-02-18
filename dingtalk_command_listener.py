@@ -1,11 +1,16 @@
 ﻿import re
 import json
+import os
+import socket
+import threading
 from pathlib import Path
 from datetime import datetime, timezone
 import time
 import subprocess
+from urllib.parse import urlparse
 
 import dingtalk_stream
+
 
 import config
 from dingtalk_quick_actions import (
@@ -13,10 +18,19 @@ from dingtalk_quick_actions import (
     parse_card_action,
     save_conversation_context_from_message,
 )
-from review_queue import find_item_by_review_id, format_pending_list, list_pending, load_db, publish_pending, reject_pending
+from review_queue import (
+    enqueue_dingtalk_manual_article,
+    find_item_by_review_id,
+    format_pending_list,
+    list_pending,
+    load_db,
+    publish_pending,
+    reject_pending,
+)
 
 INSTANCE_TAG = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
 FEATURE_TAG = "service_control_v2"
+_CARD_CALLBACK_SEEN: dict[str, float] = {}
 
 
 def _normalize_command(text: str) -> str:
@@ -53,7 +67,9 @@ def _help_text() -> str:
         "11) 状态（查看后端主开关）\n"
         "12) 会话ID\n"
         "13) 版本\n"
-        "14) 帮助"
+        "14) 投稿：@机器人 投稿 <文章链接>\n"
+        "15) 投稿：@机器人 投稿\\n标题：...\\n摘要：...\\n正文：...\n"
+        "16) 帮助"
     )
 
 
@@ -89,6 +105,119 @@ def _resolve_review_id_from_command(command: str, action: str) -> str:
     return str(latest[0].get("review_id", "")).strip()
 
 
+def _is_publish_in_progress_message(message: str) -> bool:
+    text = str(message or "").lower()
+    return ("item is publishing" in text) or ("being published" in text)
+
+
+def _is_already_processed_message(message: str) -> bool:
+    return str(message or "").strip().lower().startswith("already processed:")
+
+
+def _remember_card_callback(out_track_id: str, ttl_seconds: int = 120) -> bool:
+    key = str(out_track_id or "").strip()
+    if not key:
+        return False
+    now = time.time()
+    stale_keys = [k for k, ts in _CARD_CALLBACK_SEEN.items() if now - ts > ttl_seconds]
+    for k in stale_keys:
+        _CARD_CALLBACK_SEEN.pop(k, None)
+    if key in _CARD_CALLBACK_SEEN:
+        return True
+    _CARD_CALLBACK_SEEN[key] = now
+    return False
+
+
+def _is_dingtalk_submission_command(command: str, compact: str) -> bool:
+    text = str(command or "")
+    c = str(compact or "")
+    if ("投稿" in text) or ("改写投稿" in text) or ("发文投稿" in text) or ("生成文章" in text) or ("改写文章" in text):
+        return True
+    if c.startswith("投稿") or c.startswith("改写投稿") or c.startswith("发文投稿"):
+        return True
+    return False
+
+
+def _process_dingtalk_submission_and_publish(handler: "CommandHandler", incoming, review_id: str) -> None:
+    try:
+        ok, message = publish_pending(review_id)
+    except Exception as e:
+        ok = False
+        message = f"发布异常: {e}"
+
+    if ok:
+        handler.reply_text(f"投稿处理完成，发布成功：{message}\nreview_id={review_id}", incoming)
+    else:
+        handler.reply_text(f"投稿处理失败：{message}\nreview_id={review_id}", incoming)
+
+
+
+def _build_alert_payload_from_item(item: dict, review_id: str) -> dict:
+    return {
+        "title": str(item.get("title", "") or ""),
+        "summary": str(item.get("summary", "") or ""),
+        "score": int(item.get("score", 0) or 0),
+        "source_name": str(item.get("source_name", "") or ""),
+        "final_url": str(item.get("final_url", "") or item.get("link", "") or ""),
+        "review_id": review_id,
+        "display_title": str(item.get("title", "") or "待处理文章"),
+    }
+
+
+def _process_publish_card_action(review_id: str) -> None:
+    base_item = find_item_by_review_id(load_db(), review_id) or {}
+    try:
+        from backend_worker import send_dingtalk_alert
+
+        send_dingtalk_alert(
+            **_build_alert_payload_from_item(base_item, review_id),
+            alert_type="system_processing",
+            display_summary="已收到发布指令，开始处理。",
+        )
+    except Exception as e:
+        print(f"[WARN] 发送处理中通知失败(review_id={review_id}): {e}", flush=True)
+
+    try:
+        ok, message = publish_pending(review_id)
+    except Exception as e:
+        ok = False
+        message = f"publish_pending exception: {e}"
+        print(f"[WARN] publish action exception(review_id={review_id}): {message}", flush=True)
+
+    if ok and (not _is_already_processed_message(message)):
+        # Fresh successful publish is already notified in review_queue.publish_pending.
+        return
+
+    try:
+        from backend_worker import send_dingtalk_alert
+
+        item = find_item_by_review_id(load_db(), review_id) or base_item or {}
+        payload = _build_alert_payload_from_item(item, review_id)
+        if _is_publish_in_progress_message(message):
+            send_dingtalk_alert(
+                **payload,
+                alert_type="system_processing",
+                display_summary="正在发布处理中，请勿重复点击。",
+            )
+            return
+
+        if _is_already_processed_message(message):
+            send_dingtalk_alert(
+                **payload,
+                alert_type="manual_published",
+                draft_media_id=str(item.get("draft_media_id", "") or ""),
+                publish_id=str(item.get("publish_id", "") or ""),
+                display_summary="该文章已处理完成。",
+            )
+            return
+
+        send_dingtalk_alert(
+            **payload,
+            alert_type="manual_publish_failed",
+            display_summary=str(message or "发布失败"),
+        )
+    except Exception as e:
+        print(f"[WARN] 发送发布结果通知失败(review_id={review_id}): {e}", flush=True)
 def _load_status() -> dict:
     default = {"is_running": False, "updated_at": datetime.now(timezone.utc).isoformat()}
     try:
@@ -158,6 +287,37 @@ def _tail_text_file(path: Path, max_lines: int = 4, max_chars: int = 280) -> str
     except Exception as e:
         return f"(读取日志失败: {e})"
 
+
+def _is_local_proxy_reachable(proxy_url: str) -> bool:
+    value = str(proxy_url or "").strip()
+    if not value:
+        return True
+    try:
+        parsed = urlparse(value if "://" in value else f"http://{value}")
+        host = (parsed.hostname or "").strip().lower()
+        port = parsed.port
+        if host not in {"127.0.0.1", "localhost", "::1"} or not port:
+            return True
+        with socket.create_connection((host, int(port)), timeout=0.8):
+            return True
+    except Exception:
+        return False
+    return True
+
+def _prepare_dingtalk_network_env() -> None:
+    proxy_keys = ["HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "http_proxy", "https_proxy", "all_proxy"]
+    local_proxy_values = [os.environ.get(k, "").strip() for k in proxy_keys if os.environ.get(k, "").strip()]
+    has_broken_local_proxy = any(not _is_local_proxy_reachable(v) for v in local_proxy_values)
+    if not has_broken_local_proxy:
+        return
+    for key in proxy_keys:
+        os.environ.pop(key, None)
+    no_proxy_hosts = "api.dingtalk.com,wss-open-connection-union.dingtalk.com"
+    existing_no_proxy = os.environ.get("NO_PROXY", "").strip()
+    merged_no_proxy = ",".join(x for x in [existing_no_proxy, no_proxy_hosts] if x)
+    os.environ["NO_PROXY"] = merged_no_proxy
+    os.environ["no_proxy"] = merged_no_proxy
+    print("[WARN] Local proxy is unreachable. Disabled proxy for DingTalk stream connection.", flush=True)
 
 def _worker_runtime_summary() -> str:
     hb_path = config.BASE_DIR / ".run" / "worker_heartbeat.json"
@@ -237,6 +397,27 @@ class CommandHandler(dingtalk_stream.ChatbotHandler):
             limit = int(m.group(0)) if m else 10
             limit = max(1, min(20, limit))
             self.reply_text(format_pending_list(limit=limit), incoming)
+            return dingtalk_stream.AckMessage.STATUS_OK, "ok"
+
+        if _is_dingtalk_submission_command(command, compact):
+            ok, message, review_id = enqueue_dingtalk_manual_article(command_text=command, sender_staff_id=staff_id)
+            if not ok:
+                self.reply_text(
+                    "投稿指令解析失败。请使用以下任一格式：\n"
+                    "1) 投稿 https://文章链接\n"
+                    "2) 投稿\\n标题：...\\n摘要：...\\n正文：...\n"
+                    f"错误信息：{message}",
+                    incoming,
+                )
+                return dingtalk_stream.AckMessage.STATUS_OK, "ok"
+
+            self.reply_text(f"已收到投稿，正在处理并发布，请稍候。\nreview_id={review_id}", incoming)
+            threading.Thread(
+                target=_process_dingtalk_submission_and_publish,
+                args=(self, incoming, review_id),
+                daemon=True,
+                name=f"ding_submit_{review_id}",
+            ).start()
             return dingtalk_stream.AckMessage.STATUS_OK, "ok"
 
         if (
@@ -329,8 +510,12 @@ class CommandHandler(dingtalk_stream.ChatbotHandler):
             try:
                 ok, message = publish_pending(review_id)
                 if not ok:
-                    # Keep one immediate ack + one explicit failure reply.
-                    self.reply_text(f"发布失败：{message}", incoming)
+                    if _is_publish_in_progress_message(message):
+                        self.reply_text(f"该文章正在发布中，请勿重复点击：{review_id}", incoming)
+                    elif _is_already_processed_message(message):
+                        self.reply_text(f"该文章已处理完成：{message}", incoming)
+                    else:
+                        self.reply_text(f"发布失败：{message}", incoming)
             except Exception as e:
                 self.reply_text(f"发布失败：{e}", incoming)
             return dingtalk_stream.AckMessage.STATUS_OK, "ok"
@@ -359,6 +544,10 @@ class CardActionHandler(dingtalk_stream.CallbackHandler):
         if len(raw_preview) > 600:
             raw_preview = raw_preview[:600] + "...(truncated)"
         print(f"[CARD_RAW] {raw_preview}", flush=True)
+        out_track_id = str((callback.data or {}).get("outTrackId", "") or "").strip()
+        if _remember_card_callback(out_track_id):
+            print(f"[CARD_DUPLICATE] ignore outTrackId={out_track_id}", flush=True)
+            return dingtalk_stream.AckMessage.STATUS_OK, "ok"
         incoming = dingtalk_stream.CardCallbackMessage.from_dict(callback.data or {})
         # Different DingTalk card callback payloads may place action data either
         # in `content` or directly in the raw callback body.
@@ -371,25 +560,12 @@ class CardActionHandler(dingtalk_stream.CallbackHandler):
             return dingtalk_stream.AckMessage.STATUS_OK, "未识别按钮动作"
 
         if action == "publish":
-            ok, _message = publish_pending(review_id)
-            if not ok:
-                try:
-                    item = find_item_by_review_id(load_db(), review_id) or {}
-                    from backend_worker import send_dingtalk_alert
-
-                    send_dingtalk_alert(
-                        title=str(item.get("title", "") or ""),
-                        summary=str(item.get("summary", "") or ""),
-                        score=int(item.get("score", 0) or 0),
-                        source_name=str(item.get("source_name", "") or ""),
-                        final_url=str(item.get("final_url", "") or item.get("link", "") or ""),
-                        review_id=review_id,
-                        alert_type="manual_publish_failed",
-                        display_title=str(item.get("title", "") or "待处理文章"),
-                        display_summary=str(_message or "发布失败"),
-                    )
-                except Exception as e:
-                    print(f"[WARN] 发送发布失败通知失败(review_id={review_id}): {e}", flush=True)
+            threading.Thread(
+                target=_process_publish_card_action,
+                args=(review_id,),
+                daemon=True,
+                name=f"ding_publish_{review_id}",
+            ).start()
             return dingtalk_stream.AckMessage.STATUS_OK, "ok"
 
         if action == "reject":
@@ -421,6 +597,7 @@ def main() -> None:
     app_secret = (config.DINGTALK_STREAM_APP_SECRET or "").strip()
     if not app_key or not app_secret:
         raise RuntimeError("DINGTALK_STREAM_APP_KEY / DINGTALK_STREAM_APP_SECRET 未配置")
+    _prepare_dingtalk_network_env()
     retry = 0
     while True:
         try:
@@ -449,3 +626,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+
